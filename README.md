@@ -2,6 +2,12 @@
 - analsis of bleaching data from 2023 heatwave of belize coral populations
 - raw data comes from https://github.com/sagw/SCTLD_samples 
 
+## Biostats:
+- important script files:
+    - glm (mostly just testing things, not using these models)
+    - glmm - using bleaching count data and negative binomial 
+    - glmm_proportion - using proportion data and binomial 
+
 ## File Directory:
 ### data
 - **survey data**
