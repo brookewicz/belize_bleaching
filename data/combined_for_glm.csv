@@ -68,20 +68,20 @@ cbc_30_north,aten,juveniles_1_to_4_cm,2023-11-01,1,1,0,0,1,0,0,1,1,agaricia_tenu
 cbc_30_north,aten,over_80_cm,2022-12-01,1,0,0,1,0,0,1,0,0,agaricia_tenuifolia,Weedy,25.5,28.5,3,27.93706896551724
 cbc_30_north,aten,over_80_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,agaricia_tenuifolia,Weedy,26,29,3,27.99798387096774
 cbc_30_north,aten,over_80_cm,2023-11-01,1,1,0,0,1,0,0,1,1,agaricia_tenuifolia,Weedy,28,30,2,28.883333333333333
-cbc_30_north,dlab,11_to_20_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,11_to_20_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,21_to_40_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,21_to_40_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,41_to_80_cm,2023-12-01,1,1,0,0,1,0,0,1,1,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,41_to_80_cm,2024-02-01,1,0,0,1,0,0,1,0,0,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,5_to_10_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,5_to_10_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,isolate_1_to_4_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,isolate_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,juveniles_1_to_4_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,juveniles_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
-cbc_30_north,dlab,over_80_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,26,29,3,27.99798387096774
-cbc_30_north,dlab,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,NA,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,11_to_20_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,11_to_20_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,21_to_40_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,21_to_40_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,41_to_80_cm,2023-12-01,1,1,0,0,1,0,0,1,1,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,41_to_80_cm,2024-02-01,1,0,0,1,0,0,1,0,0,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,5_to_10_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,5_to_10_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,isolate_1_to_4_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,isolate_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,juveniles_1_to_4_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,juveniles_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
+cbc_30_north,dlab,over_80_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,26,29,3,27.99798387096774
+cbc_30_north,dlab,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,diploria_labyrinthiformis,Stress Tolerant,25.5,27.5,2,27.044540229885055
 cbc_30_north,dsto,11_to_20_cm,2023-12-01,1,0,0,1,0,0,1,0,0,dichocoenia_stokesii,Stress Tolerant,26,29,3,27.99798387096774
 cbc_30_north,dsto,11_to_20_cm,2024-02-01,1,0,0,1,0,0,1,0,0,dichocoenia_stokesii,Stress Tolerant,25.5,27.5,2,27.044540229885055
 cbc_30_north,dsto,21_to_40_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,dichocoenia_stokesii,Stress Tolerant,26,29,3,27.99798387096774
@@ -804,21 +804,21 @@ curlew_patch_reef,aaga,juveniles_1_to_4_cm,2023-11-01,37,36,0,1,0.97297297297297
 curlew_patch_reef,aaga,over_80_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,agaricia_agaricites,Weedy,27.779993,27.939995,0.16000199999999865,27.859994
 curlew_patch_reef,aaga,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,agaricia_agaricites,Weedy,25.5,27.5,2,26.82471264367816
 curlew_patch_reef,aaga,over_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,agaricia_agaricites,Weedy,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,11_to_20_cm,2024-02-01,1,0,0,1,0,0,1,0,0,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,11_to_20_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,21_to_40_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,21_to_40_cm,2024-01-01,4,0,0,4,0,0,1,0,0,acropora_cervicornis,NA,26,30,4,27.63221601489758
-curlew_patch_reef,acer,21_to_40_cm,2023-11-01,2,0,0,2,0,0,1,0,0,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,41_to_80_cm,2024-02-01,1,0,0,1,0,0,1,0,0,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,41_to_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,5_to_10_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,5_to_10_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,isolate_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,isolate_1_to_4_cm,2023-11-01,3,0,0,3,0,0,1,0,0,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,juveniles_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,juveniles_1_to_4_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
-curlew_patch_reef,acer,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,25.5,27.5,2,26.82471264367816
-curlew_patch_reef,acer,over_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,NA,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,11_to_20_cm,2024-02-01,1,0,0,1,0,0,1,0,0,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,11_to_20_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,21_to_40_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,21_to_40_cm,2024-01-01,4,0,0,4,0,0,1,0,0,acropora_cervicornis,Stress Tolerant,26,30,4,27.63221601489758
+curlew_patch_reef,acer,21_to_40_cm,2023-11-01,2,0,0,2,0,0,1,0,0,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,41_to_80_cm,2024-02-01,1,0,0,1,0,0,1,0,0,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,41_to_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,5_to_10_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,5_to_10_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,isolate_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,isolate_1_to_4_cm,2023-11-01,3,0,0,3,0,0,1,0,0,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,juveniles_1_to_4_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,juveniles_1_to_4_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
+curlew_patch_reef,acer,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,25.5,27.5,2,26.82471264367816
+curlew_patch_reef,acer,over_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,acropora_cervicornis,Stress Tolerant,28.709993,28.799994,0.09000100000000089,28.75666066666667
 curlew_patch_reef,aten,11_to_20_cm,2024-04-01,7,0,0,7,0,0,1,0,0,agaricia_tenuifolia,Weedy,25.5,39.5,14,28.702083333333334
 curlew_patch_reef,aten,11_to_20_cm,2024-08-01,5,0,0,5,0,0,1,0,0,agaricia_tenuifolia,Weedy,29,31.5,2.5,30.528897849462364
 curlew_patch_reef,aten,11_to_20_cm,2023-12-01,19,0,0,19,0,0,1,0,0,agaricia_tenuifolia,Weedy,27.779993,27.939995,0.16000199999999865,27.859994
@@ -1333,7 +1333,7 @@ south_reef_30_north,dsto,juveniles_1_to_4_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,di
 south_reef_30_north,dsto,over_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,dichocoenia_stokesii,Stress Tolerant,25,28.5,3.5,27.910447761194025
 south_reef_30_north,dsto,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,dichocoenia_stokesii,Stress Tolerant,26,27.5,1.5,27.036637931034484
 south_reef_30_north,dsto,over_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,dichocoenia_stokesii,Stress Tolerant,27.5,30,2.5,28.867361111111112
-south_reef_30_north,ffra,5_to_10_cm,2024-04-01,1,0,0,1,0,0,1,0,0,favia fragum,NA,27,48.5,21.5,28.552083333333336
+south_reef_30_north,ffra,5_to_10_cm,2024-04-01,1,0,0,1,0,0,1,0,0,favia_fragum,Stress Tolerant,27,48.5,21.5,28.552083333333336
 south_reef_30_north,hcuc,11_to_20_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,helioseris_cucullata,Weedy,27.5,30,2.5,28.867361111111112
 south_reef_30_north,hcuc,21_to_40_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,helioseris_cucullata,Weedy,27.5,30,2.5,28.867361111111112
 south_reef_30_north,hcuc,41_to_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,helioseris_cucullata,Weedy,27.5,30,2.5,28.867361111111112
@@ -1537,13 +1537,13 @@ south_reef_30_north,past,over_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,porites_ast
 south_reef_30_north,past,over_80_cm,2023-12-01,0,0,0,0,NA,NA,NA,0,NA,porites_astreoides,Weedy,25.5,29,3.5,28.007392473118284
 south_reef_30_north,past,over_80_cm,2024-02-01,0,0,0,0,NA,NA,NA,0,NA,porites_astreoides,Weedy,26,27.5,1.5,27.036637931034484
 south_reef_30_north,past,over_80_cm,2023-11-01,0,0,0,0,NA,NA,NA,0,NA,porites_astreoides,Weedy,27.5,30,2.5,28.867361111111112
-south_reef_30_north,pcli,11_to_20_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,21_to_40_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,41_to_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,5_to_10_cm,2022-12-01,1,0,0,1,0,0,1,0,0,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,isolate_1_to_4_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,juveniles_1_to_4_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
-south_reef_30_north,pcli,over_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,NA,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,11_to_20_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,21_to_40_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,41_to_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,5_to_10_cm,2022-12-01,1,0,0,1,0,0,1,0,0,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,isolate_1_to_4_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,juveniles_1_to_4_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
+south_reef_30_north,pcli,over_80_cm,2022-12-01,0,0,0,0,NA,NA,NA,0,NA,pseudodiploria_clivosa,Stress Tolerant,25,28.5,3.5,27.910447761194025
 south_reef_30_north,pdig,11_to_20_cm,2024-04-01,1,0,0,1,0,0,1,0,0,porites_digitate,Weedy,27,48.5,21.5,28.552083333333336
 south_reef_30_north,pdig,11_to_20_cm,2024-08-01,3,0,0,3,0,0,1,0,0,porites_digitate,Weedy,29.5,31,1.5,30.379032258064516
 south_reef_30_north,pdig,11_to_20_cm,2022-12-01,9,0,0,9,0,0,1,0,0,porites_digitate,Weedy,25,28.5,3.5,27.910447761194025
