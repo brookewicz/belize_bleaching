@@ -1,5 +1,5 @@
 # Belize Bleaching 
-- analsis of bleaching data from 2023 heatwave of belize coral populations
+- analysis of bleaching data from 2023 heatwave of belize coral populations
 - raw data comes from https://github.com/sagw/SCTLD_samples 
 
 ## Biostats:
