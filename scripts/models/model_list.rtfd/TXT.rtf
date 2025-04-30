@@ -115,19 +115,23 @@ full_model_interactions<-glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_histor
 Full df\
 modelc_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw + life_history + size_class + location_name + (1 | date),\
                   data = combined, family = binomial(link = "logit"))\
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
-\cf0 modeld_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + size_class + location_name + (1 | date),\
+modeld_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + size_class + location_name + (1 | date),\
+                  data = combined, family = binomial(link = "logit"))\
+model1b_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw + life_history + size_class + (1 | date) + (1 | location_name),\
                   data = combined, family = binomial(link = "logit"))\
 \pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
-\cf0 model1b_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw + life_history + size_class + (1 | date) + (1 | location_name),\
+\cf0 model1c_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw + life_history + size_class + date + (1 | location_name),\
                   data = combined, family = binomial(link = "logit"))\
-model2_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + size_class + (1 | date) + (1 | location_name),\
+model1d_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + size_class + date + (1 | location_name),\
+                  data = combined, family = binomial(link = "logit"))\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 model2_combined <- glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + size_class + (1 | date) + (1 | location_name),\
                   data = combined, family = binomial(link = "logit"))\
 model_interact_combined<-glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history + max_dhw * size_class + (1 | date) + (1 | location_name),\
                               data = combined, family = binomial(link = "logit"))\
 full_model_interact_combined<-glmmTMB(cbind(clb, total - clb) ~ max_dhw * life_history * size_class + (1 | date) + (1 | location_name),\
                               data = combined, family = binomial(link = "logit"))
-\fs24 {{\NeXTGraphic Screenshot 2025-04-23 at 10.42.47 AM.png \width26140 \height4440 \appleattachmentpadding0 \appleembedtype0 \appleaqc
+\fs24 {{\NeXTGraphic Screenshot 2025-04-30 at 12.28.52 PM.png \width26360 \height9020 \appleattachmentpadding0 \appleembedtype0 \appleaqc
 }�}
 \fs34 \
 }
