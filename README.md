@@ -8,7 +8,9 @@
     - *condition_clean*: conditions part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
     - *condition_clean_long*: raw conditions sheet but cleaned up and pivoted long (filtered sites T1-T6)
     - *demo_clean*: demographics part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
-    - *combined_summary* - combined and cleaned survey data -> use further in analysis 
+    - *combined_summary* - combined and cleaned survey data -> use further in analysis
+- **temp**
+
 
 ### scripts 
 - **surveys**
