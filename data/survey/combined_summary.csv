@@ -802,21 +802,21 @@
 "801","cbc_lagoon_reef","aaga","11_to_20_cm","Jan 2024",11,10,0
 "802","cbc_lagoon_reef","aaga","11_to_20_cm","May 2022",17,0,1
 "803","cbc_lagoon_reef","aaga","11_to_20_cm","Nov 2023",17,17,0
-"804","cbc_lagoon_reef","aaga","11_to_20_cm",NA,24,0,0
+"804","cbc_lagoon_reef","aaga","11_to_20_cm","Oct 2019",24,0,0
 "805","cbc_lagoon_reef","aaga","21_to_40_cm","Dec 2022",2,0,0
 "806","cbc_lagoon_reef","aaga","21_to_40_cm","Dec 2023",1,1,0
 "807","cbc_lagoon_reef","aaga","21_to_40_cm","Feb 2024",1,1,0
 "808","cbc_lagoon_reef","aaga","21_to_40_cm","Jan 2024",4,1,0
 "809","cbc_lagoon_reef","aaga","21_to_40_cm","May 2022",4,0,0
 "810","cbc_lagoon_reef","aaga","21_to_40_cm","Nov 2023",1,1,0
-"811","cbc_lagoon_reef","aaga","21_to_40_cm",NA,2,0,0
+"811","cbc_lagoon_reef","aaga","21_to_40_cm","Oct 2019",2,0,0
 "812","cbc_lagoon_reef","aaga","41_to_80_cm","Dec 2022",0,0,0
 "813","cbc_lagoon_reef","aaga","41_to_80_cm","Dec 2023",1,1,0
 "814","cbc_lagoon_reef","aaga","41_to_80_cm","Feb 2024",0,0,0
 "815","cbc_lagoon_reef","aaga","41_to_80_cm","Jan 2024",3,0,0
 "816","cbc_lagoon_reef","aaga","41_to_80_cm","May 2022",0,0,0
 "817","cbc_lagoon_reef","aaga","41_to_80_cm","Nov 2023",0,0,0
-"818","cbc_lagoon_reef","aaga","41_to_80_cm",NA,0,0,0
+"818","cbc_lagoon_reef","aaga","41_to_80_cm","Oct 2019",0,0,0
 "819","cbc_lagoon_reef","aaga","5_to_10_cm","Apr 2024",16,1,1
 "820","cbc_lagoon_reef","aaga","5_to_10_cm","Aug 2024",10,0,0
 "821","cbc_lagoon_reef","aaga","5_to_10_cm","Dec 2022",9,0,0
@@ -826,7 +826,7 @@
 "825","cbc_lagoon_reef","aaga","5_to_10_cm","Jun 2024",5,0,0
 "826","cbc_lagoon_reef","aaga","5_to_10_cm","May 2022",26,0,1
 "827","cbc_lagoon_reef","aaga","5_to_10_cm","Nov 2023",59,59,0
-"828","cbc_lagoon_reef","aaga","5_to_10_cm",NA,55,0,0
+"828","cbc_lagoon_reef","aaga","5_to_10_cm","Oct 2019",55,0,0
 "829","cbc_lagoon_reef","aaga","Total","Apr 2024",38,0,0
 "830","cbc_lagoon_reef","aaga","Total","Aug 2024",16,0,0
 "831","cbc_lagoon_reef","aaga","Total","Dec 2022",25,0,0
@@ -836,7 +836,7 @@
 "835","cbc_lagoon_reef","aaga","Total","Jun 2024",0,0,0
 "836","cbc_lagoon_reef","aaga","Total","May 2022",61,0,0
 "837","cbc_lagoon_reef","aaga","Total","Nov 2023",134,0,0
-"838","cbc_lagoon_reef","aaga","Total",NA,121,0,0
+"838","cbc_lagoon_reef","aaga","Total","Oct 2019",121,0,0
 "839","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Apr 2024",13,0,0
 "840","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Aug 2024",1,0,0
 "841","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Dec 2022",2,0,0
@@ -846,7 +846,7 @@
 "845","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Jun 2024",1,0,0
 "846","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","May 2022",4,0,0
 "847","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Nov 2023",2,2,0
-"848","cbc_lagoon_reef","aaga","isolate_1_to_4_cm",NA,0,0,0
+"848","cbc_lagoon_reef","aaga","isolate_1_to_4_cm","Oct 2019",0,0,0
 "849","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Apr 2024",5,0,0
 "850","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Aug 2024",5,0,0
 "851","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Dec 2022",1,0,0
@@ -855,13 +855,13 @@
 "854","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Jan 2024",11,2,0
 "855","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","May 2022",10,0,0
 "856","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Nov 2023",17,17,0
-"857","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm",NA,40,0,0
+"857","cbc_lagoon_reef","aaga","juveniles_1_to_4_cm","Oct 2019",40,0,0
 "858","cbc_lagoon_reef","aaga","over_80_cm","Dec 2022",0,0,0
 "859","cbc_lagoon_reef","aaga","over_80_cm","Dec 2023",0,0,0
 "860","cbc_lagoon_reef","aaga","over_80_cm","Feb 2024",0,0,0
 "861","cbc_lagoon_reef","aaga","over_80_cm","May 2022",0,0,0
 "862","cbc_lagoon_reef","aaga","over_80_cm","Nov 2023",0,0,0
-"863","cbc_lagoon_reef","aaga","over_80_cm",NA,0,0,0
+"863","cbc_lagoon_reef","aaga","over_80_cm","Oct 2019",0,0,0
 "864","cbc_lagoon_reef","aten","11_to_20_cm","Apr 2024",9,0,0
 "865","cbc_lagoon_reef","aten","11_to_20_cm","Aug 2024",5,0,0
 "866","cbc_lagoon_reef","aten","11_to_20_cm","Dec 2022",34,0,0
@@ -871,7 +871,7 @@
 "870","cbc_lagoon_reef","aten","11_to_20_cm","Jun 2024",11,0,0
 "871","cbc_lagoon_reef","aten","11_to_20_cm","May 2022",29,0,0
 "872","cbc_lagoon_reef","aten","11_to_20_cm","Nov 2023",21,21,0
-"873","cbc_lagoon_reef","aten","11_to_20_cm",NA,33,0,0
+"873","cbc_lagoon_reef","aten","11_to_20_cm","Oct 2019",33,0,0
 "874","cbc_lagoon_reef","aten","21_to_40_cm","Apr 2024",4,0,0
 "875","cbc_lagoon_reef","aten","21_to_40_cm","Dec 2022",30,0,0
 "876","cbc_lagoon_reef","aten","21_to_40_cm","Dec 2023",2,2,0
@@ -880,14 +880,14 @@
 "879","cbc_lagoon_reef","aten","21_to_40_cm","Jun 2024",3,0,0
 "880","cbc_lagoon_reef","aten","21_to_40_cm","May 2022",17,0,0
 "881","cbc_lagoon_reef","aten","21_to_40_cm","Nov 2023",27,27,0
-"882","cbc_lagoon_reef","aten","21_to_40_cm",NA,19,0,0
+"882","cbc_lagoon_reef","aten","21_to_40_cm","Oct 2019",19,0,0
 "883","cbc_lagoon_reef","aten","41_to_80_cm","Dec 2022",20,0,0
 "884","cbc_lagoon_reef","aten","41_to_80_cm","Dec 2023",18,18,0
 "885","cbc_lagoon_reef","aten","41_to_80_cm","Feb 2024",0,0,0
 "886","cbc_lagoon_reef","aten","41_to_80_cm","Jan 2024",3,3,0
 "887","cbc_lagoon_reef","aten","41_to_80_cm","May 2022",12,1,0
 "888","cbc_lagoon_reef","aten","41_to_80_cm","Nov 2023",10,10,0
-"889","cbc_lagoon_reef","aten","41_to_80_cm",NA,18,0,0
+"889","cbc_lagoon_reef","aten","41_to_80_cm","Oct 2019",18,0,0
 "890","cbc_lagoon_reef","aten","5_to_10_cm","Apr 2024",29,0,0
 "891","cbc_lagoon_reef","aten","5_to_10_cm","Aug 2024",8,0,0
 "892","cbc_lagoon_reef","aten","5_to_10_cm","Dec 2022",23,0,0
@@ -897,7 +897,7 @@
 "896","cbc_lagoon_reef","aten","5_to_10_cm","Jun 2024",26,0,0
 "897","cbc_lagoon_reef","aten","5_to_10_cm","May 2022",22,0,0
 "898","cbc_lagoon_reef","aten","5_to_10_cm","Nov 2023",9,9,0
-"899","cbc_lagoon_reef","aten","5_to_10_cm",NA,10,0,0
+"899","cbc_lagoon_reef","aten","5_to_10_cm","Oct 2019",10,0,0
 "900","cbc_lagoon_reef","aten","Total","Apr 2024",84,0,0
 "901","cbc_lagoon_reef","aten","Total","Aug 2024",21,0,0
 "902","cbc_lagoon_reef","aten","Total","Dec 2022",117,0,0
@@ -907,7 +907,7 @@
 "906","cbc_lagoon_reef","aten","Total","Jun 2024",0,0,0
 "907","cbc_lagoon_reef","aten","Total","May 2022",94,0,0
 "908","cbc_lagoon_reef","aten","Total","Nov 2023",100,0,0
-"909","cbc_lagoon_reef","aten","Total",NA,107,0,0
+"909","cbc_lagoon_reef","aten","Total","Oct 2019",107,0,0
 "910","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Apr 2024",39,0,0
 "911","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Aug 2024",7,0,0
 "912","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Dec 2022",1,0,0
@@ -917,7 +917,7 @@
 "916","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Jun 2024",8,0,0
 "917","cbc_lagoon_reef","aten","isolate_1_to_4_cm","May 2022",10,0,0
 "918","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Nov 2023",0,0,0
-"919","cbc_lagoon_reef","aten","isolate_1_to_4_cm",NA,0,0,0
+"919","cbc_lagoon_reef","aten","isolate_1_to_4_cm","Oct 2019",0,0,0
 "920","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Apr 2024",3,0,0
 "921","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Aug 2024",1,0,0
 "922","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Dec 2022",3,0,0
@@ -927,95 +927,95 @@
 "926","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Jun 2024",16,0,0
 "927","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","May 2022",0,0,0
 "928","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Nov 2023",2,0,0
-"929","cbc_lagoon_reef","aten","juveniles_1_to_4_cm",NA,20,0,0
+"929","cbc_lagoon_reef","aten","juveniles_1_to_4_cm","Oct 2019",20,0,0
 "930","cbc_lagoon_reef","aten","over_80_cm","Dec 2022",6,0,0
 "931","cbc_lagoon_reef","aten","over_80_cm","Dec 2023",2,2,0
 "932","cbc_lagoon_reef","aten","over_80_cm","Feb 2024",0,0,0
 "933","cbc_lagoon_reef","aten","over_80_cm","May 2022",4,0,0
 "934","cbc_lagoon_reef","aten","over_80_cm","Nov 2023",4,4,0
-"935","cbc_lagoon_reef","aten","over_80_cm",NA,7,0,0
+"935","cbc_lagoon_reef","aten","over_80_cm","Oct 2019",7,0,0
 "936","cbc_lagoon_reef","cnat","Total","Aug 2024",1,0,0
 "937","cbc_lagoon_reef","cnat","juveniles_1_to_4_cm","Aug 2024",1,0,0
 "938","cbc_lagoon_reef","dlab","11_to_20_cm","May 2022",0,0,0
-"939","cbc_lagoon_reef","dlab","11_to_20_cm",NA,1,0,0
+"939","cbc_lagoon_reef","dlab","11_to_20_cm","Oct 2019",1,0,0
 "940","cbc_lagoon_reef","dlab","21_to_40_cm","May 2022",1,0,0
-"941","cbc_lagoon_reef","dlab","21_to_40_cm",NA,1,0,0
+"941","cbc_lagoon_reef","dlab","21_to_40_cm","Oct 2019",1,0,0
 "942","cbc_lagoon_reef","dlab","41_to_80_cm","May 2022",0,0,0
-"943","cbc_lagoon_reef","dlab","41_to_80_cm",NA,0,0,0
+"943","cbc_lagoon_reef","dlab","41_to_80_cm","Oct 2019",0,0,0
 "944","cbc_lagoon_reef","dlab","5_to_10_cm","May 2022",0,0,0
-"945","cbc_lagoon_reef","dlab","5_to_10_cm",NA,0,0,0
+"945","cbc_lagoon_reef","dlab","5_to_10_cm","Oct 2019",0,0,0
 "946","cbc_lagoon_reef","dlab","Total","May 2022",1,0,0
-"947","cbc_lagoon_reef","dlab","Total",NA,2,0,0
+"947","cbc_lagoon_reef","dlab","Total","Oct 2019",2,0,0
 "948","cbc_lagoon_reef","dlab","isolate_1_to_4_cm","May 2022",0,0,0
-"949","cbc_lagoon_reef","dlab","isolate_1_to_4_cm",NA,0,0,0
+"949","cbc_lagoon_reef","dlab","isolate_1_to_4_cm","Oct 2019",0,0,0
 "950","cbc_lagoon_reef","dlab","juveniles_1_to_4_cm","May 2022",0,0,0
-"951","cbc_lagoon_reef","dlab","juveniles_1_to_4_cm",NA,0,0,0
+"951","cbc_lagoon_reef","dlab","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "952","cbc_lagoon_reef","dlab","over_80_cm","May 2022",0,0,0
-"953","cbc_lagoon_reef","dlab","over_80_cm",NA,0,0,0
+"953","cbc_lagoon_reef","dlab","over_80_cm","Oct 2019",0,0,0
 "954","cbc_lagoon_reef","dsto","11_to_20_cm","May 2022",0,0,0
-"955","cbc_lagoon_reef","dsto","11_to_20_cm",NA,0,0,0
+"955","cbc_lagoon_reef","dsto","11_to_20_cm","Oct 2019",0,0,0
 "956","cbc_lagoon_reef","dsto","21_to_40_cm","May 2022",1,0,0
-"957","cbc_lagoon_reef","dsto","21_to_40_cm",NA,0,0,0
+"957","cbc_lagoon_reef","dsto","21_to_40_cm","Oct 2019",0,0,0
 "958","cbc_lagoon_reef","dsto","41_to_80_cm","May 2022",0,0,0
-"959","cbc_lagoon_reef","dsto","41_to_80_cm",NA,0,0,0
+"959","cbc_lagoon_reef","dsto","41_to_80_cm","Oct 2019",0,0,0
 "960","cbc_lagoon_reef","dsto","5_to_10_cm","May 2022",0,0,0
-"961","cbc_lagoon_reef","dsto","5_to_10_cm",NA,1,0,0
+"961","cbc_lagoon_reef","dsto","5_to_10_cm","Oct 2019",1,0,0
 "962","cbc_lagoon_reef","dsto","Total","May 2022",1,0,0
-"963","cbc_lagoon_reef","dsto","Total",NA,3,0,0
+"963","cbc_lagoon_reef","dsto","Total","Oct 2019",3,0,0
 "964","cbc_lagoon_reef","dsto","isolate_1_to_4_cm","May 2022",0,0,0
-"965","cbc_lagoon_reef","dsto","isolate_1_to_4_cm",NA,1,0,0
+"965","cbc_lagoon_reef","dsto","isolate_1_to_4_cm","Oct 2019",1,0,0
 "966","cbc_lagoon_reef","dsto","juveniles_1_to_4_cm","May 2022",0,0,0
-"967","cbc_lagoon_reef","dsto","juveniles_1_to_4_cm",NA,1,0,0
+"967","cbc_lagoon_reef","dsto","juveniles_1_to_4_cm","Oct 2019",1,0,0
 "968","cbc_lagoon_reef","dsto","over_80_cm","May 2022",0,0,0
-"969","cbc_lagoon_reef","dsto","over_80_cm",NA,0,0,0
+"969","cbc_lagoon_reef","dsto","over_80_cm","Oct 2019",0,0,0
 "970","cbc_lagoon_reef","dstr","21_to_40_cm","May 2022",1,0,1
 "971","cbc_lagoon_reef","efas","11_to_20_cm","May 2022",0,0,0
 "972","cbc_lagoon_reef","efas","11_to_20_cm","Nov 2023",0,0,0
-"973","cbc_lagoon_reef","efas","11_to_20_cm",NA,1,0,0
+"973","cbc_lagoon_reef","efas","11_to_20_cm","Oct 2019",1,0,0
 "974","cbc_lagoon_reef","efas","21_to_40_cm","May 2022",0,0,0
 "975","cbc_lagoon_reef","efas","21_to_40_cm","Nov 2023",0,0,0
-"976","cbc_lagoon_reef","efas","21_to_40_cm",NA,0,0,0
+"976","cbc_lagoon_reef","efas","21_to_40_cm","Oct 2019",0,0,0
 "977","cbc_lagoon_reef","efas","41_to_80_cm","May 2022",0,0,0
 "978","cbc_lagoon_reef","efas","41_to_80_cm","Nov 2023",0,0,0
-"979","cbc_lagoon_reef","efas","41_to_80_cm",NA,0,0,0
+"979","cbc_lagoon_reef","efas","41_to_80_cm","Oct 2019",0,0,0
 "980","cbc_lagoon_reef","efas","5_to_10_cm","May 2022",0,0,0
 "981","cbc_lagoon_reef","efas","5_to_10_cm","Nov 2023",0,0,0
-"982","cbc_lagoon_reef","efas","5_to_10_cm",NA,1,0,0
+"982","cbc_lagoon_reef","efas","5_to_10_cm","Oct 2019",1,0,0
 "983","cbc_lagoon_reef","efas","Total","Aug 2024",1,0,0
 "984","cbc_lagoon_reef","efas","Total","May 2022",1,0,0
 "985","cbc_lagoon_reef","efas","Total","Nov 2023",1,0,0
-"986","cbc_lagoon_reef","efas","Total",NA,2,0,0
+"986","cbc_lagoon_reef","efas","Total","Oct 2019",2,0,0
 "987","cbc_lagoon_reef","efas","isolate_1_to_4_cm","May 2022",0,0,0
 "988","cbc_lagoon_reef","efas","isolate_1_to_4_cm","Nov 2023",0,0,0
-"989","cbc_lagoon_reef","efas","isolate_1_to_4_cm",NA,0,0,0
+"989","cbc_lagoon_reef","efas","isolate_1_to_4_cm","Oct 2019",0,0,0
 "990","cbc_lagoon_reef","efas","juveniles_1_to_4_cm","Aug 2024",1,0,0
 "991","cbc_lagoon_reef","efas","juveniles_1_to_4_cm","May 2022",1,0,0
 "992","cbc_lagoon_reef","efas","juveniles_1_to_4_cm","Nov 2023",1,0,0
-"993","cbc_lagoon_reef","efas","juveniles_1_to_4_cm",NA,0,0,0
+"993","cbc_lagoon_reef","efas","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "994","cbc_lagoon_reef","efas","over_80_cm","May 2022",0,0,0
 "995","cbc_lagoon_reef","efas","over_80_cm","Nov 2023",0,0,0
-"996","cbc_lagoon_reef","efas","over_80_cm",NA,0,0,0
+"996","cbc_lagoon_reef","efas","over_80_cm","Oct 2019",0,0,0
 "997","cbc_lagoon_reef","hcuc","11_to_20_cm","Dec 2022",1,0,0
 "998","cbc_lagoon_reef","hcuc","11_to_20_cm","Jan 2024",1,0,1
-"999","cbc_lagoon_reef","hcuc","11_to_20_cm",NA,0,0,0
+"999","cbc_lagoon_reef","hcuc","11_to_20_cm","Oct 2019",0,0,0
 "1000","cbc_lagoon_reef","hcuc","21_to_40_cm","Dec 2022",1,0,0
-"1001","cbc_lagoon_reef","hcuc","21_to_40_cm",NA,0,0,0
+"1001","cbc_lagoon_reef","hcuc","21_to_40_cm","Oct 2019",0,0,0
 "1002","cbc_lagoon_reef","hcuc","41_to_80_cm","Dec 2022",0,0,0
-"1003","cbc_lagoon_reef","hcuc","41_to_80_cm",NA,0,0,0
+"1003","cbc_lagoon_reef","hcuc","41_to_80_cm","Oct 2019",0,0,0
 "1004","cbc_lagoon_reef","hcuc","5_to_10_cm","Aug 2024",2,0,0
 "1005","cbc_lagoon_reef","hcuc","5_to_10_cm","Dec 2022",0,0,0
 "1006","cbc_lagoon_reef","hcuc","5_to_10_cm","Jan 2024",1,0,0
-"1007","cbc_lagoon_reef","hcuc","5_to_10_cm",NA,1,0,0
+"1007","cbc_lagoon_reef","hcuc","5_to_10_cm","Oct 2019",1,0,0
 "1008","cbc_lagoon_reef","hcuc","Total","Aug 2024",2,0,0
 "1009","cbc_lagoon_reef","hcuc","Total","Dec 2022",2,0,0
 "1010","cbc_lagoon_reef","hcuc","Total","Jan 2024",2,0,0
-"1011","cbc_lagoon_reef","hcuc","Total",NA,1,0,0
+"1011","cbc_lagoon_reef","hcuc","Total","Oct 2019",1,0,0
 "1012","cbc_lagoon_reef","hcuc","isolate_1_to_4_cm","Dec 2022",0,0,0
-"1013","cbc_lagoon_reef","hcuc","isolate_1_to_4_cm",NA,0,0,0
+"1013","cbc_lagoon_reef","hcuc","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1014","cbc_lagoon_reef","hcuc","juveniles_1_to_4_cm","Dec 2022",0,0,0
-"1015","cbc_lagoon_reef","hcuc","juveniles_1_to_4_cm",NA,0,0,0
+"1015","cbc_lagoon_reef","hcuc","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1016","cbc_lagoon_reef","hcuc","over_80_cm","Dec 2022",0,0,0
-"1017","cbc_lagoon_reef","hcuc","over_80_cm",NA,0,0,0
+"1017","cbc_lagoon_reef","hcuc","over_80_cm","Oct 2019",0,0,0
 "1018","cbc_lagoon_reef","mcav","11_to_20_cm","Apr 2024",1,0,0
 "1019","cbc_lagoon_reef","mcav","11_to_20_cm","Dec 2022",1,0,0
 "1020","cbc_lagoon_reef","mcav","11_to_20_cm","Dec 2023",0,0,0
@@ -1024,7 +1024,7 @@
 "1023","cbc_lagoon_reef","mcav","11_to_20_cm","Jun 2024",1,0,0
 "1024","cbc_lagoon_reef","mcav","11_to_20_cm","May 2022",1,0,0
 "1025","cbc_lagoon_reef","mcav","11_to_20_cm","Nov 2023",1,0,0
-"1026","cbc_lagoon_reef","mcav","11_to_20_cm",NA,7,0,0
+"1026","cbc_lagoon_reef","mcav","11_to_20_cm","Oct 2019",7,0,0
 "1027","cbc_lagoon_reef","mcav","21_to_40_cm","Apr 2024",1,0,0
 "1028","cbc_lagoon_reef","mcav","21_to_40_cm","Aug 2024",2,0,0
 "1029","cbc_lagoon_reef","mcav","21_to_40_cm","Dec 2022",1,0,0
@@ -1034,21 +1034,21 @@
 "1033","cbc_lagoon_reef","mcav","21_to_40_cm","Jun 2024",1,0,0
 "1034","cbc_lagoon_reef","mcav","21_to_40_cm","May 2022",3,0,1
 "1035","cbc_lagoon_reef","mcav","21_to_40_cm","Nov 2023",0,0,0
-"1036","cbc_lagoon_reef","mcav","21_to_40_cm",NA,2,0,0
+"1036","cbc_lagoon_reef","mcav","21_to_40_cm","Oct 2019",2,0,0
 "1037","cbc_lagoon_reef","mcav","41_to_80_cm","Dec 2022",0,0,0
 "1038","cbc_lagoon_reef","mcav","41_to_80_cm","Dec 2023",0,0,0
 "1039","cbc_lagoon_reef","mcav","41_to_80_cm","Feb 2024",0,0,0
 "1040","cbc_lagoon_reef","mcav","41_to_80_cm","Jun 2024",2,0,0
 "1041","cbc_lagoon_reef","mcav","41_to_80_cm","May 2022",1,0,0
 "1042","cbc_lagoon_reef","mcav","41_to_80_cm","Nov 2023",1,0,0
-"1043","cbc_lagoon_reef","mcav","41_to_80_cm",NA,0,0,0
+"1043","cbc_lagoon_reef","mcav","41_to_80_cm","Oct 2019",0,0,0
 "1044","cbc_lagoon_reef","mcav","5_to_10_cm","Aug 2024",2,0,0
 "1045","cbc_lagoon_reef","mcav","5_to_10_cm","Dec 2022",0,0,0
 "1046","cbc_lagoon_reef","mcav","5_to_10_cm","Dec 2023",0,0,0
 "1047","cbc_lagoon_reef","mcav","5_to_10_cm","Feb 2024",0,0,0
 "1048","cbc_lagoon_reef","mcav","5_to_10_cm","May 2022",0,0,0
 "1049","cbc_lagoon_reef","mcav","5_to_10_cm","Nov 2023",2,0,0
-"1050","cbc_lagoon_reef","mcav","5_to_10_cm",NA,3,0,0
+"1050","cbc_lagoon_reef","mcav","5_to_10_cm","Oct 2019",3,0,0
 "1051","cbc_lagoon_reef","mcav","Total","Apr 2024",2,0,0
 "1052","cbc_lagoon_reef","mcav","Total","Aug 2024",4,0,0
 "1053","cbc_lagoon_reef","mcav","Total","Dec 2022",2,0,0
@@ -1058,50 +1058,50 @@
 "1057","cbc_lagoon_reef","mcav","Total","Jun 2024",0,0,0
 "1058","cbc_lagoon_reef","mcav","Total","May 2022",5,0,0
 "1059","cbc_lagoon_reef","mcav","Total","Nov 2023",4,0,0
-"1060","cbc_lagoon_reef","mcav","Total",NA,12,0,0
+"1060","cbc_lagoon_reef","mcav","Total","Oct 2019",12,0,0
 "1061","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Dec 2022",0,0,0
 "1062","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Dec 2023",0,0,0
 "1063","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Feb 2024",0,0,0
 "1064","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Jan 2024",1,0,0
 "1065","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","May 2022",0,0,0
 "1066","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1067","cbc_lagoon_reef","mcav","isolate_1_to_4_cm",NA,0,0,0
+"1067","cbc_lagoon_reef","mcav","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1068","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","Dec 2022",0,0,0
 "1069","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","Dec 2023",0,0,0
 "1070","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","Feb 2024",0,0,0
 "1071","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","May 2022",0,0,0
 "1072","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","Nov 2023",0,0,0
-"1073","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm",NA,0,0,0
+"1073","cbc_lagoon_reef","mcav","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1074","cbc_lagoon_reef","mcav","over_80_cm","Dec 2022",0,0,0
 "1075","cbc_lagoon_reef","mcav","over_80_cm","Dec 2023",0,0,0
 "1076","cbc_lagoon_reef","mcav","over_80_cm","Feb 2024",0,0,0
 "1077","cbc_lagoon_reef","mcav","over_80_cm","May 2022",0,0,0
 "1078","cbc_lagoon_reef","mcav","over_80_cm","Nov 2023",0,0,0
-"1079","cbc_lagoon_reef","mcav","over_80_cm",NA,0,0,0
-"1080","cbc_lagoon_reef","mdec","11_to_20_cm",NA,0,0,0
-"1081","cbc_lagoon_reef","mdec","21_to_40_cm",NA,0,0,0
-"1082","cbc_lagoon_reef","mdec","41_to_80_cm",NA,0,0,0
+"1079","cbc_lagoon_reef","mcav","over_80_cm","Oct 2019",0,0,0
+"1080","cbc_lagoon_reef","mdec","11_to_20_cm","Oct 2019",0,0,0
+"1081","cbc_lagoon_reef","mdec","21_to_40_cm","Oct 2019",0,0,0
+"1082","cbc_lagoon_reef","mdec","41_to_80_cm","Oct 2019",0,0,0
 "1083","cbc_lagoon_reef","mdec","5_to_10_cm","Aug 2024",1,0,0
-"1084","cbc_lagoon_reef","mdec","5_to_10_cm",NA,3,0,0
+"1084","cbc_lagoon_reef","mdec","5_to_10_cm","Oct 2019",3,0,0
 "1085","cbc_lagoon_reef","mdec","Total","Aug 2024",1,0,0
-"1086","cbc_lagoon_reef","mdec","Total",NA,3,0,0
-"1087","cbc_lagoon_reef","mdec","isolate_1_to_4_cm",NA,0,0,0
-"1088","cbc_lagoon_reef","mdec","juveniles_1_to_4_cm",NA,0,0,0
-"1089","cbc_lagoon_reef","mdec","over_80_cm",NA,0,0,0
-"1090","cbc_lagoon_reef","mmea","11_to_20_cm",NA,0,0,0
-"1091","cbc_lagoon_reef","mmea","21_to_40_cm",NA,1,0,0
-"1092","cbc_lagoon_reef","mmea","41_to_80_cm",NA,0,0,0
-"1093","cbc_lagoon_reef","mmea","5_to_10_cm",NA,0,0,0
-"1094","cbc_lagoon_reef","mmea","Total",NA,1,0,0
-"1095","cbc_lagoon_reef","mmea","isolate_1_to_4_cm",NA,0,0,0
-"1096","cbc_lagoon_reef","mmea","juveniles_1_to_4_cm",NA,0,0,0
-"1097","cbc_lagoon_reef","mmea","over_80_cm",NA,0,0,0
+"1086","cbc_lagoon_reef","mdec","Total","Oct 2019",3,0,0
+"1087","cbc_lagoon_reef","mdec","isolate_1_to_4_cm","Oct 2019",0,0,0
+"1088","cbc_lagoon_reef","mdec","juveniles_1_to_4_cm","Oct 2019",0,0,0
+"1089","cbc_lagoon_reef","mdec","over_80_cm","Oct 2019",0,0,0
+"1090","cbc_lagoon_reef","mmea","11_to_20_cm","Oct 2019",0,0,0
+"1091","cbc_lagoon_reef","mmea","21_to_40_cm","Oct 2019",1,0,0
+"1092","cbc_lagoon_reef","mmea","41_to_80_cm","Oct 2019",0,0,0
+"1093","cbc_lagoon_reef","mmea","5_to_10_cm","Oct 2019",0,0,0
+"1094","cbc_lagoon_reef","mmea","Total","Oct 2019",1,0,0
+"1095","cbc_lagoon_reef","mmea","isolate_1_to_4_cm","Oct 2019",0,0,0
+"1096","cbc_lagoon_reef","mmea","juveniles_1_to_4_cm","Oct 2019",0,0,0
+"1097","cbc_lagoon_reef","mmea","over_80_cm","Oct 2019",0,0,0
 "1098","cbc_lagoon_reef","oann","11_to_20_cm","Aug 2024",3,0,0
 "1099","cbc_lagoon_reef","oann","11_to_20_cm","Dec 2022",2,0,0
 "1100","cbc_lagoon_reef","oann","11_to_20_cm","Feb 2024",0,0,0
 "1101","cbc_lagoon_reef","oann","11_to_20_cm","Jan 2024",1,0,0
 "1102","cbc_lagoon_reef","oann","11_to_20_cm","Nov 2023",1,1,0
-"1103","cbc_lagoon_reef","oann","11_to_20_cm",NA,0,0,0
+"1103","cbc_lagoon_reef","oann","11_to_20_cm","Oct 2019",0,0,0
 "1104","cbc_lagoon_reef","oann","21_to_40_cm","Apr 2024",1,0,1
 "1105","cbc_lagoon_reef","oann","21_to_40_cm","Dec 2022",4,0,0
 "1106","cbc_lagoon_reef","oann","21_to_40_cm","Feb 2024",2,0,1
@@ -1109,16 +1109,16 @@
 "1108","cbc_lagoon_reef","oann","21_to_40_cm","Jun 2024",2,0,0
 "1109","cbc_lagoon_reef","oann","21_to_40_cm","May 2022",0,0,0
 "1110","cbc_lagoon_reef","oann","21_to_40_cm","Nov 2023",2,1,1
-"1111","cbc_lagoon_reef","oann","21_to_40_cm",NA,2,0,0
+"1111","cbc_lagoon_reef","oann","21_to_40_cm","Oct 2019",2,0,0
 "1112","cbc_lagoon_reef","oann","41_to_80_cm","Dec 2022",0,0,0
 "1113","cbc_lagoon_reef","oann","41_to_80_cm","Feb 2024",1,0,0
 "1114","cbc_lagoon_reef","oann","41_to_80_cm","Nov 2023",0,0,0
-"1115","cbc_lagoon_reef","oann","41_to_80_cm",NA,0,0,0
+"1115","cbc_lagoon_reef","oann","41_to_80_cm","Oct 2019",0,0,0
 "1116","cbc_lagoon_reef","oann","5_to_10_cm","Apr 2024",1,0,0
 "1117","cbc_lagoon_reef","oann","5_to_10_cm","Dec 2022",0,0,0
 "1118","cbc_lagoon_reef","oann","5_to_10_cm","Feb 2024",2,0,0
 "1119","cbc_lagoon_reef","oann","5_to_10_cm","Nov 2023",2,0,0
-"1120","cbc_lagoon_reef","oann","5_to_10_cm",NA,12,0,0
+"1120","cbc_lagoon_reef","oann","5_to_10_cm","Oct 2019",12,0,0
 "1121","cbc_lagoon_reef","oann","Total","Apr 2024",1,0,0
 "1122","cbc_lagoon_reef","oann","Total","Aug 2024",3,0,0
 "1123","cbc_lagoon_reef","oann","Total","Dec 2022",6,0,0
@@ -1126,32 +1126,32 @@
 "1125","cbc_lagoon_reef","oann","Total","Jan 2024",3,0,0
 "1126","cbc_lagoon_reef","oann","Total","Jun 2024",0,0,0
 "1127","cbc_lagoon_reef","oann","Total","Nov 2023",5,0,0
-"1128","cbc_lagoon_reef","oann","Total",NA,15,0,0
+"1128","cbc_lagoon_reef","oann","Total","Oct 2019",15,0,0
 "1129","cbc_lagoon_reef","oann","isolate_1_to_4_cm","Dec 2022",0,0,0
 "1130","cbc_lagoon_reef","oann","isolate_1_to_4_cm","Feb 2024",0,0,0
 "1131","cbc_lagoon_reef","oann","isolate_1_to_4_cm","Jun 2024",2,0,0
 "1132","cbc_lagoon_reef","oann","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1133","cbc_lagoon_reef","oann","isolate_1_to_4_cm",NA,1,0,0
+"1133","cbc_lagoon_reef","oann","isolate_1_to_4_cm","Oct 2019",1,0,0
 "1134","cbc_lagoon_reef","oann","juveniles_1_to_4_cm","Dec 2022",0,0,0
 "1135","cbc_lagoon_reef","oann","juveniles_1_to_4_cm","Feb 2024",0,0,0
 "1136","cbc_lagoon_reef","oann","juveniles_1_to_4_cm","Nov 2023",0,0,0
-"1137","cbc_lagoon_reef","oann","juveniles_1_to_4_cm",NA,0,0,0
+"1137","cbc_lagoon_reef","oann","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1138","cbc_lagoon_reef","oann","over_80_cm","Dec 2022",0,0,0
 "1139","cbc_lagoon_reef","oann","over_80_cm","Feb 2024",0,0,0
 "1140","cbc_lagoon_reef","oann","over_80_cm","Nov 2023",0,0,0
-"1141","cbc_lagoon_reef","oann","over_80_cm",NA,0,0,0
+"1141","cbc_lagoon_reef","oann","over_80_cm","Oct 2019",0,0,0
 "1142","cbc_lagoon_reef","ofav","11_to_20_cm","Dec 2023",1,0,0
 "1143","cbc_lagoon_reef","ofav","11_to_20_cm","Feb 2024",1,0,0
 "1144","cbc_lagoon_reef","ofav","11_to_20_cm","May 2022",2,0,1
 "1145","cbc_lagoon_reef","ofav","11_to_20_cm","Nov 2023",0,0,0
-"1146","cbc_lagoon_reef","ofav","11_to_20_cm",NA,0,0,0
+"1146","cbc_lagoon_reef","ofav","11_to_20_cm","Oct 2019",0,0,0
 "1147","cbc_lagoon_reef","ofav","21_to_40_cm","Apr 2024",1,0,0
 "1148","cbc_lagoon_reef","ofav","21_to_40_cm","Dec 2023",2,0,0
 "1149","cbc_lagoon_reef","ofav","21_to_40_cm","Feb 2024",0,0,0
 "1150","cbc_lagoon_reef","ofav","21_to_40_cm","Jan 2024",1,0,0
 "1151","cbc_lagoon_reef","ofav","21_to_40_cm","May 2022",3,0,0
 "1152","cbc_lagoon_reef","ofav","21_to_40_cm","Nov 2023",0,0,0
-"1153","cbc_lagoon_reef","ofav","21_to_40_cm",NA,0,0,0
+"1153","cbc_lagoon_reef","ofav","21_to_40_cm","Oct 2019",0,0,0
 "1154","cbc_lagoon_reef","ofav","41_to_80_cm","Apr 2024",1,0,0
 "1155","cbc_lagoon_reef","ofav","41_to_80_cm","Aug 2024",1,0,0
 "1156","cbc_lagoon_reef","ofav","41_to_80_cm","Dec 2023",3,0,0
@@ -1160,14 +1160,14 @@
 "1159","cbc_lagoon_reef","ofav","41_to_80_cm","Jun 2024",1,0,0
 "1160","cbc_lagoon_reef","ofav","41_to_80_cm","May 2022",0,0,0
 "1161","cbc_lagoon_reef","ofav","41_to_80_cm","Nov 2023",1,0,0
-"1162","cbc_lagoon_reef","ofav","41_to_80_cm",NA,1,0,0
+"1162","cbc_lagoon_reef","ofav","41_to_80_cm","Oct 2019",1,0,0
 "1163","cbc_lagoon_reef","ofav","5_to_10_cm","Aug 2024",1,0,0
 "1164","cbc_lagoon_reef","ofav","5_to_10_cm","Dec 2023",1,0,0
 "1165","cbc_lagoon_reef","ofav","5_to_10_cm","Feb 2024",0,0,0
 "1166","cbc_lagoon_reef","ofav","5_to_10_cm","Jan 2024",1,0,0
 "1167","cbc_lagoon_reef","ofav","5_to_10_cm","May 2022",0,0,0
 "1168","cbc_lagoon_reef","ofav","5_to_10_cm","Nov 2023",0,0,0
-"1169","cbc_lagoon_reef","ofav","5_to_10_cm",NA,1,0,0
+"1169","cbc_lagoon_reef","ofav","5_to_10_cm","Oct 2019",1,0,0
 "1170","cbc_lagoon_reef","ofav","Total","Apr 2024",3,0,0
 "1171","cbc_lagoon_reef","ofav","Total","Aug 2024",3,0,0
 "1172","cbc_lagoon_reef","ofav","Total","Dec 2023",7,0,0
@@ -1176,25 +1176,25 @@
 "1175","cbc_lagoon_reef","ofav","Total","Jun 2024",0,0,0
 "1176","cbc_lagoon_reef","ofav","Total","May 2022",7,0,0
 "1177","cbc_lagoon_reef","ofav","Total","Nov 2023",1,0,0
-"1178","cbc_lagoon_reef","ofav","Total",NA,2,0,0
+"1178","cbc_lagoon_reef","ofav","Total","Oct 2019",2,0,0
 "1179","cbc_lagoon_reef","ofav","isolate_1_to_4_cm","Dec 2023",0,0,0
 "1180","cbc_lagoon_reef","ofav","isolate_1_to_4_cm","Feb 2024",0,0,0
 "1181","cbc_lagoon_reef","ofav","isolate_1_to_4_cm","May 2022",0,0,0
 "1182","cbc_lagoon_reef","ofav","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1183","cbc_lagoon_reef","ofav","isolate_1_to_4_cm",NA,0,0,0
+"1183","cbc_lagoon_reef","ofav","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1184","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","Aug 2024",1,0,0
 "1185","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","Dec 2023",0,0,0
 "1186","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","Feb 2024",0,0,0
 "1187","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","May 2022",1,0,0
 "1188","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","Nov 2023",0,0,0
-"1189","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm",NA,0,0,0
+"1189","cbc_lagoon_reef","ofav","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1190","cbc_lagoon_reef","ofav","over_80_cm","Apr 2024",1,0,0
 "1191","cbc_lagoon_reef","ofav","over_80_cm","Dec 2023",0,0,0
 "1192","cbc_lagoon_reef","ofav","over_80_cm","Feb 2024",0,0,0
 "1193","cbc_lagoon_reef","ofav","over_80_cm","Jan 2024",1,1,0
 "1194","cbc_lagoon_reef","ofav","over_80_cm","May 2022",1,0,0
 "1195","cbc_lagoon_reef","ofav","over_80_cm","Nov 2023",0,0,0
-"1196","cbc_lagoon_reef","ofav","over_80_cm",NA,0,0,0
+"1196","cbc_lagoon_reef","ofav","over_80_cm","Oct 2019",0,0,0
 "1197","cbc_lagoon_reef","orbi","11_to_20_cm","May 2022",1,0,0
 "1198","cbc_lagoon_reef","orbi","21_to_40_cm","May 2022",0,0,0
 "1199","cbc_lagoon_reef","orbi","41_to_80_cm","May 2022",0,0,0
@@ -1212,7 +1212,7 @@
 "1211","cbc_lagoon_reef","past","11_to_20_cm","Jun 2024",37,0,0
 "1212","cbc_lagoon_reef","past","11_to_20_cm","May 2022",27,0,0
 "1213","cbc_lagoon_reef","past","11_to_20_cm","Nov 2023",19,13,0
-"1214","cbc_lagoon_reef","past","11_to_20_cm",NA,31,0,0
+"1214","cbc_lagoon_reef","past","11_to_20_cm","Oct 2019",31,0,0
 "1215","cbc_lagoon_reef","past","21_to_40_cm","Apr 2024",18,0,0
 "1216","cbc_lagoon_reef","past","21_to_40_cm","Aug 2024",1,0,0
 "1217","cbc_lagoon_reef","past","21_to_40_cm","Dec 2022",3,0,0
@@ -1222,14 +1222,14 @@
 "1221","cbc_lagoon_reef","past","21_to_40_cm","Jun 2024",7,0,0
 "1222","cbc_lagoon_reef","past","21_to_40_cm","May 2022",5,0,0
 "1223","cbc_lagoon_reef","past","21_to_40_cm","Nov 2023",3,3,0
-"1224","cbc_lagoon_reef","past","21_to_40_cm",NA,1,0,0
+"1224","cbc_lagoon_reef","past","21_to_40_cm","Oct 2019",1,0,0
 "1225","cbc_lagoon_reef","past","41_to_80_cm","Apr 2024",1,0,0
 "1226","cbc_lagoon_reef","past","41_to_80_cm","Dec 2022",0,0,0
 "1227","cbc_lagoon_reef","past","41_to_80_cm","Dec 2023",0,0,0
 "1228","cbc_lagoon_reef","past","41_to_80_cm","Feb 2024",0,0,0
 "1229","cbc_lagoon_reef","past","41_to_80_cm","May 2022",0,0,0
 "1230","cbc_lagoon_reef","past","41_to_80_cm","Nov 2023",0,0,0
-"1231","cbc_lagoon_reef","past","41_to_80_cm",NA,0,0,0
+"1231","cbc_lagoon_reef","past","41_to_80_cm","Oct 2019",0,0,0
 "1232","cbc_lagoon_reef","past","5_to_10_cm","Apr 2024",8,0,0
 "1233","cbc_lagoon_reef","past","5_to_10_cm","Aug 2024",45,0,1
 "1234","cbc_lagoon_reef","past","5_to_10_cm","Dec 2022",20,0,0
@@ -1239,7 +1239,7 @@
 "1238","cbc_lagoon_reef","past","5_to_10_cm","Jun 2024",41,1,1
 "1239","cbc_lagoon_reef","past","5_to_10_cm","May 2022",17,0,0
 "1240","cbc_lagoon_reef","past","5_to_10_cm","Nov 2023",46,33,0
-"1241","cbc_lagoon_reef","past","5_to_10_cm",NA,24,0,0
+"1241","cbc_lagoon_reef","past","5_to_10_cm","Oct 2019",24,0,0
 "1242","cbc_lagoon_reef","past","Total","Apr 2024",105,0,0
 "1243","cbc_lagoon_reef","past","Total","Aug 2024",104,0,0
 "1244","cbc_lagoon_reef","past","Total","Dec 2022",49,0,0
@@ -1249,7 +1249,7 @@
 "1248","cbc_lagoon_reef","past","Total","Jun 2024",0,0,0
 "1249","cbc_lagoon_reef","past","Total","May 2022",68,0,0
 "1250","cbc_lagoon_reef","past","Total","Nov 2023",87,0,0
-"1251","cbc_lagoon_reef","past","Total",NA,71,0,0
+"1251","cbc_lagoon_reef","past","Total","Oct 2019",71,0,0
 "1252","cbc_lagoon_reef","past","isolate_1_to_4_cm","Apr 2024",26,0,2
 "1253","cbc_lagoon_reef","past","isolate_1_to_4_cm","Aug 2024",7,0,0
 "1254","cbc_lagoon_reef","past","isolate_1_to_4_cm","Dec 2022",0,0,0
@@ -1258,7 +1258,7 @@
 "1257","cbc_lagoon_reef","past","isolate_1_to_4_cm","Jan 2024",2,0,0
 "1258","cbc_lagoon_reef","past","isolate_1_to_4_cm","May 2022",1,0,1
 "1259","cbc_lagoon_reef","past","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1260","cbc_lagoon_reef","past","isolate_1_to_4_cm",NA,1,0,0
+"1260","cbc_lagoon_reef","past","isolate_1_to_4_cm","Oct 2019",1,0,0
 "1261","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Apr 2024",4,0,0
 "1262","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Aug 2024",26,0,0
 "1263","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Dec 2022",0,0,0
@@ -1268,13 +1268,13 @@
 "1267","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Jun 2024",15,0,0
 "1268","cbc_lagoon_reef","past","juveniles_1_to_4_cm","May 2022",18,0,0
 "1269","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Nov 2023",18,8,0
-"1270","cbc_lagoon_reef","past","juveniles_1_to_4_cm",NA,14,0,0
+"1270","cbc_lagoon_reef","past","juveniles_1_to_4_cm","Oct 2019",14,0,0
 "1271","cbc_lagoon_reef","past","over_80_cm","Dec 2022",0,0,0
 "1272","cbc_lagoon_reef","past","over_80_cm","Dec 2023",0,0,0
 "1273","cbc_lagoon_reef","past","over_80_cm","Feb 2024",0,0,0
 "1274","cbc_lagoon_reef","past","over_80_cm","May 2022",0,0,0
 "1275","cbc_lagoon_reef","past","over_80_cm","Nov 2023",0,0,0
-"1276","cbc_lagoon_reef","past","over_80_cm",NA,0,0,0
+"1276","cbc_lagoon_reef","past","over_80_cm","Oct 2019",0,0,0
 "1277","cbc_lagoon_reef","pdig","11_to_20_cm","Apr 2024",8,0,2
 "1278","cbc_lagoon_reef","pdig","11_to_20_cm","Aug 2024",4,1,1
 "1279","cbc_lagoon_reef","pdig","11_to_20_cm","Dec 2022",5,0,0
@@ -1284,7 +1284,7 @@
 "1283","cbc_lagoon_reef","pdig","11_to_20_cm","Jun 2024",2,0,2
 "1284","cbc_lagoon_reef","pdig","11_to_20_cm","May 2022",6,0,0
 "1285","cbc_lagoon_reef","pdig","11_to_20_cm","Nov 2023",6,4,0
-"1286","cbc_lagoon_reef","pdig","11_to_20_cm",NA,6,0,0
+"1286","cbc_lagoon_reef","pdig","11_to_20_cm","Oct 2019",6,0,0
 "1287","cbc_lagoon_reef","pdig","21_to_40_cm","Apr 2024",2,0,0
 "1288","cbc_lagoon_reef","pdig","21_to_40_cm","Dec 2022",6,0,0
 "1289","cbc_lagoon_reef","pdig","21_to_40_cm","Dec 2023",0,0,0
@@ -1292,14 +1292,14 @@
 "1291","cbc_lagoon_reef","pdig","21_to_40_cm","Jun 2024",1,0,0
 "1292","cbc_lagoon_reef","pdig","21_to_40_cm","May 2022",2,0,0
 "1293","cbc_lagoon_reef","pdig","21_to_40_cm","Nov 2023",2,0,0
-"1294","cbc_lagoon_reef","pdig","21_to_40_cm",NA,4,0,0
+"1294","cbc_lagoon_reef","pdig","21_to_40_cm","Oct 2019",4,0,0
 "1295","cbc_lagoon_reef","pdig","41_to_80_cm","Apr 2024",1,0,0
 "1296","cbc_lagoon_reef","pdig","41_to_80_cm","Dec 2022",0,0,0
 "1297","cbc_lagoon_reef","pdig","41_to_80_cm","Dec 2023",0,0,0
 "1298","cbc_lagoon_reef","pdig","41_to_80_cm","Feb 2024",0,0,0
 "1299","cbc_lagoon_reef","pdig","41_to_80_cm","May 2022",0,0,0
 "1300","cbc_lagoon_reef","pdig","41_to_80_cm","Nov 2023",0,0,0
-"1301","cbc_lagoon_reef","pdig","41_to_80_cm",NA,0,0,0
+"1301","cbc_lagoon_reef","pdig","41_to_80_cm","Oct 2019",0,0,0
 "1302","cbc_lagoon_reef","pdig","5_to_10_cm","Apr 2024",14,6,2
 "1303","cbc_lagoon_reef","pdig","5_to_10_cm","Aug 2024",7,0,1
 "1304","cbc_lagoon_reef","pdig","5_to_10_cm","Dec 2022",2,0,0
@@ -1309,7 +1309,7 @@
 "1308","cbc_lagoon_reef","pdig","5_to_10_cm","Jun 2024",12,0,2
 "1309","cbc_lagoon_reef","pdig","5_to_10_cm","May 2022",8,1,0
 "1310","cbc_lagoon_reef","pdig","5_to_10_cm","Nov 2023",9,7,0
-"1311","cbc_lagoon_reef","pdig","5_to_10_cm",NA,8,0,0
+"1311","cbc_lagoon_reef","pdig","5_to_10_cm","Oct 2019",8,0,0
 "1312","cbc_lagoon_reef","pdig","Total","Apr 2024",26,0,0
 "1313","cbc_lagoon_reef","pdig","Total","Aug 2024",21,0,0
 "1314","cbc_lagoon_reef","pdig","Total","Dec 2022",16,0,0
@@ -1319,7 +1319,7 @@
 "1318","cbc_lagoon_reef","pdig","Total","Jun 2024",0,0,0
 "1319","cbc_lagoon_reef","pdig","Total","May 2022",18,0,0
 "1320","cbc_lagoon_reef","pdig","Total","Nov 2023",34,0,0
-"1321","cbc_lagoon_reef","pdig","Total",NA,26,0,0
+"1321","cbc_lagoon_reef","pdig","Total","Oct 2019",26,0,0
 "1322","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Apr 2024",1,1,0
 "1323","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Aug 2024",6,0,0
 "1324","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Dec 2022",2,0,0
@@ -1329,7 +1329,7 @@
 "1328","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Jun 2024",2,0,2
 "1329","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","May 2022",0,0,0
 "1330","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Nov 2023",10,8,0
-"1331","cbc_lagoon_reef","pdig","isolate_1_to_4_cm",NA,3,0,0
+"1331","cbc_lagoon_reef","pdig","isolate_1_to_4_cm","Oct 2019",3,0,0
 "1332","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Aug 2024",4,0,0
 "1333","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Dec 2022",1,0,0
 "1334","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Dec 2023",1,1,0
@@ -1337,13 +1337,13 @@
 "1336","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Jan 2024",2,0,0
 "1337","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","May 2022",2,0,0
 "1338","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Nov 2023",7,1,0
-"1339","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm",NA,5,0,0
+"1339","cbc_lagoon_reef","pdig","juveniles_1_to_4_cm","Oct 2019",5,0,0
 "1340","cbc_lagoon_reef","pdig","over_80_cm","Dec 2022",0,0,0
 "1341","cbc_lagoon_reef","pdig","over_80_cm","Dec 2023",0,0,0
 "1342","cbc_lagoon_reef","pdig","over_80_cm","Feb 2024",0,0,0
 "1343","cbc_lagoon_reef","pdig","over_80_cm","May 2022",0,0,0
 "1344","cbc_lagoon_reef","pdig","over_80_cm","Nov 2023",0,0,0
-"1345","cbc_lagoon_reef","pdig","over_80_cm",NA,0,0,0
+"1345","cbc_lagoon_reef","pdig","over_80_cm","Oct 2019",0,0,0
 "1346","cbc_lagoon_reef","pstr","11_to_20_cm","Apr 2024",1,0,0
 "1347","cbc_lagoon_reef","pstr","11_to_20_cm","Aug 2024",1,0,0
 "1348","cbc_lagoon_reef","pstr","11_to_20_cm","Dec 2022",2,0,0
@@ -1351,26 +1351,26 @@
 "1350","cbc_lagoon_reef","pstr","11_to_20_cm","Feb 2024",0,0,0
 "1351","cbc_lagoon_reef","pstr","11_to_20_cm","Jun 2024",2,0,0
 "1352","cbc_lagoon_reef","pstr","11_to_20_cm","Nov 2023",0,0,0
-"1353","cbc_lagoon_reef","pstr","11_to_20_cm",NA,2,0,0
+"1353","cbc_lagoon_reef","pstr","11_to_20_cm","Oct 2019",2,0,0
 "1354","cbc_lagoon_reef","pstr","21_to_40_cm","Aug 2024",2,0,0
 "1355","cbc_lagoon_reef","pstr","21_to_40_cm","Dec 2022",0,0,0
 "1356","cbc_lagoon_reef","pstr","21_to_40_cm","Dec 2023",2,2,1
 "1357","cbc_lagoon_reef","pstr","21_to_40_cm","Feb 2024",0,0,0
 "1358","cbc_lagoon_reef","pstr","21_to_40_cm","Jun 2024",2,0,0
 "1359","cbc_lagoon_reef","pstr","21_to_40_cm","Nov 2023",2,0,1
-"1360","cbc_lagoon_reef","pstr","21_to_40_cm",NA,3,0,0
+"1360","cbc_lagoon_reef","pstr","21_to_40_cm","Oct 2019",3,0,0
 "1361","cbc_lagoon_reef","pstr","41_to_80_cm","Dec 2022",0,0,0
 "1362","cbc_lagoon_reef","pstr","41_to_80_cm","Dec 2023",0,0,0
 "1363","cbc_lagoon_reef","pstr","41_to_80_cm","Feb 2024",0,0,0
 "1364","cbc_lagoon_reef","pstr","41_to_80_cm","Nov 2023",1,0,1
-"1365","cbc_lagoon_reef","pstr","41_to_80_cm",NA,0,0,0
+"1365","cbc_lagoon_reef","pstr","41_to_80_cm","Oct 2019",0,0,0
 "1366","cbc_lagoon_reef","pstr","5_to_10_cm","Aug 2024",1,0,0
 "1367","cbc_lagoon_reef","pstr","5_to_10_cm","Dec 2022",0,0,0
 "1368","cbc_lagoon_reef","pstr","5_to_10_cm","Dec 2023",1,0,0
 "1369","cbc_lagoon_reef","pstr","5_to_10_cm","Feb 2024",4,0,0
 "1370","cbc_lagoon_reef","pstr","5_to_10_cm","Jan 2024",1,0,0
 "1371","cbc_lagoon_reef","pstr","5_to_10_cm","Nov 2023",2,2,0
-"1372","cbc_lagoon_reef","pstr","5_to_10_cm",NA,0,0,0
+"1372","cbc_lagoon_reef","pstr","5_to_10_cm","Oct 2019",0,0,0
 "1373","cbc_lagoon_reef","pstr","Total","Apr 2024",2,0,0
 "1374","cbc_lagoon_reef","pstr","Total","Aug 2024",4,0,0
 "1375","cbc_lagoon_reef","pstr","Total","Dec 2022",2,0,0
@@ -1379,23 +1379,23 @@
 "1378","cbc_lagoon_reef","pstr","Total","Jan 2024",1,0,0
 "1379","cbc_lagoon_reef","pstr","Total","Jun 2024",0,0,0
 "1380","cbc_lagoon_reef","pstr","Total","Nov 2023",5,0,0
-"1381","cbc_lagoon_reef","pstr","Total",NA,5,0,0
+"1381","cbc_lagoon_reef","pstr","Total","Oct 2019",5,0,0
 "1382","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Apr 2024",1,0,0
 "1383","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Dec 2022",0,0,0
 "1384","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Dec 2023",0,0,0
 "1385","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Feb 2024",0,0,0
 "1386","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Nov 2023",1,0,0
-"1387","cbc_lagoon_reef","pstr","isolate_1_to_4_cm",NA,0,0,0
+"1387","cbc_lagoon_reef","pstr","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1388","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm","Dec 2022",0,0,0
 "1389","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm","Dec 2023",0,0,0
 "1390","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm","Feb 2024",0,0,0
 "1391","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm","Nov 2023",0,0,0
-"1392","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm",NA,0,0,0
+"1392","cbc_lagoon_reef","pstr","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1393","cbc_lagoon_reef","pstr","over_80_cm","Dec 2022",0,0,0
 "1394","cbc_lagoon_reef","pstr","over_80_cm","Dec 2023",0,0,0
 "1395","cbc_lagoon_reef","pstr","over_80_cm","Feb 2024",0,0,0
 "1396","cbc_lagoon_reef","pstr","over_80_cm","Nov 2023",0,0,0
-"1397","cbc_lagoon_reef","pstr","over_80_cm",NA,0,0,0
+"1397","cbc_lagoon_reef","pstr","over_80_cm","Oct 2019",0,0,0
 "1398","cbc_lagoon_reef","sint","11_to_20_cm","Apr 2024",1,0,0
 "1399","cbc_lagoon_reef","sint","11_to_20_cm","Aug 2024",1,0,0
 "1400","cbc_lagoon_reef","sint","11_to_20_cm","Dec 2022",0,0,0
@@ -1404,18 +1404,18 @@
 "1403","cbc_lagoon_reef","sint","11_to_20_cm","Jun 2024",2,0,0
 "1404","cbc_lagoon_reef","sint","11_to_20_cm","May 2022",0,0,0
 "1405","cbc_lagoon_reef","sint","11_to_20_cm","Nov 2023",0,0,0
-"1406","cbc_lagoon_reef","sint","11_to_20_cm",NA,1,0,0
+"1406","cbc_lagoon_reef","sint","11_to_20_cm","Oct 2019",1,0,0
 "1407","cbc_lagoon_reef","sint","21_to_40_cm","Dec 2022",0,0,0
 "1408","cbc_lagoon_reef","sint","21_to_40_cm","Feb 2024",1,0,1
 "1409","cbc_lagoon_reef","sint","21_to_40_cm","Jan 2024",1,0,0
 "1410","cbc_lagoon_reef","sint","21_to_40_cm","May 2022",2,0,0
 "1411","cbc_lagoon_reef","sint","21_to_40_cm","Nov 2023",0,0,0
-"1412","cbc_lagoon_reef","sint","21_to_40_cm",NA,1,0,0
+"1412","cbc_lagoon_reef","sint","21_to_40_cm","Oct 2019",1,0,0
 "1413","cbc_lagoon_reef","sint","41_to_80_cm","Dec 2022",0,0,0
 "1414","cbc_lagoon_reef","sint","41_to_80_cm","Feb 2024",0,0,0
 "1415","cbc_lagoon_reef","sint","41_to_80_cm","May 2022",0,0,0
 "1416","cbc_lagoon_reef","sint","41_to_80_cm","Nov 2023",0,0,0
-"1417","cbc_lagoon_reef","sint","41_to_80_cm",NA,0,0,0
+"1417","cbc_lagoon_reef","sint","41_to_80_cm","Oct 2019",0,0,0
 "1418","cbc_lagoon_reef","sint","5_to_10_cm","Apr 2024",1,0,0
 "1419","cbc_lagoon_reef","sint","5_to_10_cm","Aug 2024",3,0,0
 "1420","cbc_lagoon_reef","sint","5_to_10_cm","Dec 2022",0,0,0
@@ -1424,7 +1424,7 @@
 "1423","cbc_lagoon_reef","sint","5_to_10_cm","Jun 2024",1,0,0
 "1424","cbc_lagoon_reef","sint","5_to_10_cm","May 2022",0,0,0
 "1425","cbc_lagoon_reef","sint","5_to_10_cm","Nov 2023",5,3,0
-"1426","cbc_lagoon_reef","sint","5_to_10_cm",NA,2,0,0
+"1426","cbc_lagoon_reef","sint","5_to_10_cm","Oct 2019",2,0,0
 "1427","cbc_lagoon_reef","sint","Total","Apr 2024",4,0,0
 "1428","cbc_lagoon_reef","sint","Total","Aug 2024",7,0,0
 "1429","cbc_lagoon_reef","sint","Total","Dec 2022",1,0,0
@@ -1433,62 +1433,62 @@
 "1432","cbc_lagoon_reef","sint","Total","Jun 2024",0,0,0
 "1433","cbc_lagoon_reef","sint","Total","May 2022",3,0,0
 "1434","cbc_lagoon_reef","sint","Total","Nov 2023",6,0,0
-"1435","cbc_lagoon_reef","sint","Total",NA,5,0,0
+"1435","cbc_lagoon_reef","sint","Total","Oct 2019",5,0,0
 "1436","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Apr 2024",2,0,0
 "1437","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Aug 2024",1,0,0
 "1438","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Dec 2022",0,0,0
 "1439","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Feb 2024",1,0,0
 "1440","cbc_lagoon_reef","sint","isolate_1_to_4_cm","May 2022",1,0,0
 "1441","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1442","cbc_lagoon_reef","sint","isolate_1_to_4_cm",NA,0,0,0
+"1442","cbc_lagoon_reef","sint","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1443","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","Aug 2024",2,0,0
 "1444","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","Dec 2022",1,0,0
 "1445","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","Feb 2024",3,0,0
 "1446","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","May 2022",0,0,0
 "1447","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","Nov 2023",1,0,0
-"1448","cbc_lagoon_reef","sint","juveniles_1_to_4_cm",NA,1,0,0
+"1448","cbc_lagoon_reef","sint","juveniles_1_to_4_cm","Oct 2019",1,0,0
 "1449","cbc_lagoon_reef","sint","over_80_cm","Dec 2022",0,0,0
 "1450","cbc_lagoon_reef","sint","over_80_cm","Feb 2024",0,0,0
 "1451","cbc_lagoon_reef","sint","over_80_cm","May 2022",0,0,0
 "1452","cbc_lagoon_reef","sint","over_80_cm","Nov 2023",0,0,0
-"1453","cbc_lagoon_reef","sint","over_80_cm",NA,0,0,0
+"1453","cbc_lagoon_reef","sint","over_80_cm","Oct 2019",0,0,0
 "1454","cbc_lagoon_reef","srad","11_to_20_cm","Dec 2023",0,0,0
 "1455","cbc_lagoon_reef","srad","11_to_20_cm","May 2022",2,0,0
 "1456","cbc_lagoon_reef","srad","11_to_20_cm","Nov 2023",0,0,0
-"1457","cbc_lagoon_reef","srad","11_to_20_cm",NA,0,0,0
+"1457","cbc_lagoon_reef","srad","11_to_20_cm","Oct 2019",0,0,0
 "1458","cbc_lagoon_reef","srad","21_to_40_cm","Dec 2023",0,0,0
 "1459","cbc_lagoon_reef","srad","21_to_40_cm","May 2022",2,0,0
 "1460","cbc_lagoon_reef","srad","21_to_40_cm","Nov 2023",0,0,0
-"1461","cbc_lagoon_reef","srad","21_to_40_cm",NA,0,0,0
+"1461","cbc_lagoon_reef","srad","21_to_40_cm","Oct 2019",0,0,0
 "1462","cbc_lagoon_reef","srad","41_to_80_cm","Dec 2023",0,0,0
 "1463","cbc_lagoon_reef","srad","41_to_80_cm","May 2022",0,0,0
 "1464","cbc_lagoon_reef","srad","41_to_80_cm","Nov 2023",0,0,0
-"1465","cbc_lagoon_reef","srad","41_to_80_cm",NA,0,0,0
+"1465","cbc_lagoon_reef","srad","41_to_80_cm","Oct 2019",0,0,0
 "1466","cbc_lagoon_reef","srad","5_to_10_cm","Dec 2023",0,0,0
 "1467","cbc_lagoon_reef","srad","5_to_10_cm","Jan 2024",1,0,0
 "1468","cbc_lagoon_reef","srad","5_to_10_cm","May 2022",3,0,0
 "1469","cbc_lagoon_reef","srad","5_to_10_cm","Nov 2023",1,0,0
-"1470","cbc_lagoon_reef","srad","5_to_10_cm",NA,1,0,0
+"1470","cbc_lagoon_reef","srad","5_to_10_cm","Oct 2019",1,0,0
 "1471","cbc_lagoon_reef","srad","Total","Aug 2024",1,0,0
 "1472","cbc_lagoon_reef","srad","Total","Dec 2023",1,0,0
 "1473","cbc_lagoon_reef","srad","Total","Jan 2024",2,0,0
 "1474","cbc_lagoon_reef","srad","Total","May 2022",7,0,0
 "1475","cbc_lagoon_reef","srad","Total","Nov 2023",2,0,0
-"1476","cbc_lagoon_reef","srad","Total",NA,1,0,0
+"1476","cbc_lagoon_reef","srad","Total","Oct 2019",1,0,0
 "1477","cbc_lagoon_reef","srad","isolate_1_to_4_cm","Dec 2023",1,0,0
 "1478","cbc_lagoon_reef","srad","isolate_1_to_4_cm","Jan 2024",1,0,0
 "1479","cbc_lagoon_reef","srad","isolate_1_to_4_cm","May 2022",0,0,0
 "1480","cbc_lagoon_reef","srad","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1481","cbc_lagoon_reef","srad","isolate_1_to_4_cm",NA,0,0,0
+"1481","cbc_lagoon_reef","srad","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1482","cbc_lagoon_reef","srad","juveniles_1_to_4_cm","Aug 2024",1,0,0
 "1483","cbc_lagoon_reef","srad","juveniles_1_to_4_cm","Dec 2023",0,0,0
 "1484","cbc_lagoon_reef","srad","juveniles_1_to_4_cm","May 2022",0,0,0
 "1485","cbc_lagoon_reef","srad","juveniles_1_to_4_cm","Nov 2023",1,0,0
-"1486","cbc_lagoon_reef","srad","juveniles_1_to_4_cm",NA,0,0,0
+"1486","cbc_lagoon_reef","srad","juveniles_1_to_4_cm","Oct 2019",0,0,0
 "1487","cbc_lagoon_reef","srad","over_80_cm","Dec 2023",0,0,0
 "1488","cbc_lagoon_reef","srad","over_80_cm","May 2022",0,0,0
 "1489","cbc_lagoon_reef","srad","over_80_cm","Nov 2023",0,0,0
-"1490","cbc_lagoon_reef","srad","over_80_cm",NA,0,0,0
+"1490","cbc_lagoon_reef","srad","over_80_cm","Oct 2019",0,0,0
 "1491","cbc_lagoon_reef","ssid","11_to_20_cm","Apr 2024",6,0,0
 "1492","cbc_lagoon_reef","ssid","11_to_20_cm","Aug 2024",7,0,4
 "1493","cbc_lagoon_reef","ssid","11_to_20_cm","Dec 2022",5,0,0
@@ -1498,7 +1498,7 @@
 "1497","cbc_lagoon_reef","ssid","11_to_20_cm","Jun 2024",6,0,1
 "1498","cbc_lagoon_reef","ssid","11_to_20_cm","May 2022",12,0,0
 "1499","cbc_lagoon_reef","ssid","11_to_20_cm","Nov 2023",6,2,0
-"1500","cbc_lagoon_reef","ssid","11_to_20_cm",NA,16,0,0
+"1500","cbc_lagoon_reef","ssid","11_to_20_cm","Oct 2019",16,0,0
 "1501","cbc_lagoon_reef","ssid","21_to_40_cm","Apr 2024",3,0,0
 "1502","cbc_lagoon_reef","ssid","21_to_40_cm","Aug 2024",2,0,0
 "1503","cbc_lagoon_reef","ssid","21_to_40_cm","Dec 2022",5,0,0
@@ -1508,7 +1508,7 @@
 "1507","cbc_lagoon_reef","ssid","21_to_40_cm","Jun 2024",1,0,1
 "1508","cbc_lagoon_reef","ssid","21_to_40_cm","May 2022",7,0,0
 "1509","cbc_lagoon_reef","ssid","21_to_40_cm","Nov 2023",2,0,0
-"1510","cbc_lagoon_reef","ssid","21_to_40_cm",NA,6,0,0
+"1510","cbc_lagoon_reef","ssid","21_to_40_cm","Oct 2019",6,0,0
 "1511","cbc_lagoon_reef","ssid","41_to_80_cm","Dec 2022",2,0,0
 "1512","cbc_lagoon_reef","ssid","41_to_80_cm","Dec 2023",0,0,0
 "1513","cbc_lagoon_reef","ssid","41_to_80_cm","Feb 2024",0,0,0
@@ -1516,7 +1516,7 @@
 "1515","cbc_lagoon_reef","ssid","41_to_80_cm","Jun 2024",1,0,0
 "1516","cbc_lagoon_reef","ssid","41_to_80_cm","May 2022",0,0,0
 "1517","cbc_lagoon_reef","ssid","41_to_80_cm","Nov 2023",0,0,0
-"1518","cbc_lagoon_reef","ssid","41_to_80_cm",NA,0,0,0
+"1518","cbc_lagoon_reef","ssid","41_to_80_cm","Oct 2019",0,0,0
 "1519","cbc_lagoon_reef","ssid","5_to_10_cm","Apr 2024",6,0,0
 "1520","cbc_lagoon_reef","ssid","5_to_10_cm","Aug 2024",11,0,0
 "1521","cbc_lagoon_reef","ssid","5_to_10_cm","Dec 2022",0,0,0
@@ -1526,7 +1526,7 @@
 "1525","cbc_lagoon_reef","ssid","5_to_10_cm","Jun 2024",8,0,0
 "1526","cbc_lagoon_reef","ssid","5_to_10_cm","May 2022",5,0,1
 "1527","cbc_lagoon_reef","ssid","5_to_10_cm","Nov 2023",8,2,0
-"1528","cbc_lagoon_reef","ssid","5_to_10_cm",NA,13,0,0
+"1528","cbc_lagoon_reef","ssid","5_to_10_cm","Oct 2019",13,0,0
 "1529","cbc_lagoon_reef","ssid","Total","Apr 2024",73,0,0
 "1530","cbc_lagoon_reef","ssid","Total","Aug 2024",52,0,0
 "1531","cbc_lagoon_reef","ssid","Total","Dec 2022",12,0,0
@@ -1536,7 +1536,7 @@
 "1535","cbc_lagoon_reef","ssid","Total","Jun 2024",0,0,0
 "1536","cbc_lagoon_reef","ssid","Total","May 2022",24,0,0
 "1537","cbc_lagoon_reef","ssid","Total","Nov 2023",45,0,0
-"1538","cbc_lagoon_reef","ssid","Total",NA,48,0,0
+"1538","cbc_lagoon_reef","ssid","Total","Oct 2019",48,0,0
 "1539","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Apr 2024",53,0,0
 "1540","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Aug 2024",28,0,0
 "1541","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Dec 2022",0,0,0
@@ -1546,7 +1546,7 @@
 "1545","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Jun 2024",10,0,0
 "1546","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","May 2022",0,0,0
 "1547","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Nov 2023",27,2,0
-"1548","cbc_lagoon_reef","ssid","isolate_1_to_4_cm",NA,2,0,0
+"1548","cbc_lagoon_reef","ssid","isolate_1_to_4_cm","Oct 2019",2,0,0
 "1549","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Apr 2024",5,0,0
 "1550","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Aug 2024",4,0,0
 "1551","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Dec 2022",0,0,0
@@ -1556,13 +1556,13 @@
 "1555","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Jun 2024",6,0,0
 "1556","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","May 2022",0,0,0
 "1557","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Nov 2023",2,0,0
-"1558","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm",NA,11,0,0
+"1558","cbc_lagoon_reef","ssid","juveniles_1_to_4_cm","Oct 2019",11,0,0
 "1559","cbc_lagoon_reef","ssid","over_80_cm","Dec 2022",0,0,0
 "1560","cbc_lagoon_reef","ssid","over_80_cm","Dec 2023",0,0,0
 "1561","cbc_lagoon_reef","ssid","over_80_cm","Feb 2024",0,0,0
 "1562","cbc_lagoon_reef","ssid","over_80_cm","May 2022",0,0,0
 "1563","cbc_lagoon_reef","ssid","over_80_cm","Nov 2023",0,0,0
-"1564","cbc_lagoon_reef","ssid","over_80_cm",NA,0,0,0
+"1564","cbc_lagoon_reef","ssid","over_80_cm","Oct 2019",0,0,0
 "1565","cbc_lagoon_reef","unks","21_to_40_cm","May 2022",1,0,1
 "1566","curlew_patch_reef","aaga","11_to_20_cm","Apr 2024",10,0,0
 "1567","curlew_patch_reef","aaga","11_to_20_cm","Aug 2024",12,3,0
@@ -1573,7 +1573,7 @@
 "1572","curlew_patch_reef","aaga","11_to_20_cm","Jun 2024",8,0,0
 "1573","curlew_patch_reef","aaga","11_to_20_cm","May 2022",7,0,0
 "1574","curlew_patch_reef","aaga","11_to_20_cm","Nov 2023",23,23,0
-"1575","curlew_patch_reef","aaga","11_to_20_cm",NA,0,0,0
+"1575","curlew_patch_reef","aaga","11_to_20_cm","Oct 2019",0,0,0
 "1576","curlew_patch_reef","aaga","21_to_40_cm","Apr 2024",1,0,0
 "1577","curlew_patch_reef","aaga","21_to_40_cm","Aug 2024",1,0,0
 "1578","curlew_patch_reef","aaga","21_to_40_cm","Dec 2022",3,0,0
@@ -1598,7 +1598,7 @@
 "1597","curlew_patch_reef","aaga","5_to_10_cm","Jun 2024",18,1,1
 "1598","curlew_patch_reef","aaga","5_to_10_cm","May 2022",11,0,0
 "1599","curlew_patch_reef","aaga","5_to_10_cm","Nov 2023",69,69,0
-"1600","curlew_patch_reef","aaga","5_to_10_cm",NA,0,0,0
+"1600","curlew_patch_reef","aaga","5_to_10_cm","Oct 2019",0,0,0
 "1601","curlew_patch_reef","aaga","Total","Apr 2024",38,0,0
 "1602","curlew_patch_reef","aaga","Total","Aug 2024",59,0,0
 "1603","curlew_patch_reef","aaga","Total","Dec 2022",50,0,0
@@ -1616,7 +1616,7 @@
 "1615","curlew_patch_reef","aaga","isolate_1_to_4_cm","Jun 2024",5,0,0
 "1616","curlew_patch_reef","aaga","isolate_1_to_4_cm","May 2022",0,0,0
 "1617","curlew_patch_reef","aaga","isolate_1_to_4_cm","Nov 2023",0,0,0
-"1618","curlew_patch_reef","aaga","isolate_1_to_4_cm",NA,0,0,0
+"1618","curlew_patch_reef","aaga","isolate_1_to_4_cm","Oct 2019",0,0,0
 "1619","curlew_patch_reef","aaga","juveniles_1_to_4_cm","Apr 2024",12,0,0
 "1620","curlew_patch_reef","aaga","juveniles_1_to_4_cm","Aug 2024",15,0,0
 "1621","curlew_patch_reef","aaga","juveniles_1_to_4_cm","Dec 2022",5,0,0
@@ -1631,7 +1631,7 @@
 "1630","curlew_patch_reef","aaga","over_80_cm","Feb 2024",0,0,0
 "1631","curlew_patch_reef","aaga","over_80_cm","May 2022",0,0,0
 "1632","curlew_patch_reef","aaga","over_80_cm","Nov 2023",0,0,0
-"1633","curlew_patch_reef","aata","5_to_10_cm",NA,0,0,0
+"1633","curlew_patch_reef","aata","5_to_10_cm","Oct 2019",0,0,0
 "1634","curlew_patch_reef","acer","11_to_20_cm","Feb 2024",1,0,0
 "1635","curlew_patch_reef","acer","11_to_20_cm","Jun 2024",0,0,0
 "1636","curlew_patch_reef","acer","11_to_20_cm","Nov 2023",0,0,0
@@ -1660,7 +1660,7 @@
 "1659","curlew_patch_reef","aten","11_to_20_cm","Jun 2024",22,0,0
 "1660","curlew_patch_reef","aten","11_to_20_cm","May 2022",6,0,0
 "1661","curlew_patch_reef","aten","11_to_20_cm","Nov 2023",22,22,0
-"1662","curlew_patch_reef","aten","11_to_20_cm",NA,0,0,0
+"1662","curlew_patch_reef","aten","11_to_20_cm","Oct 2019",0,0,0
 "1663","curlew_patch_reef","aten","21_to_40_cm","Aug 2024",2,1,0
 "1664","curlew_patch_reef","aten","21_to_40_cm","Dec 2022",14,0,0
 "1665","curlew_patch_reef","aten","21_to_40_cm","Dec 2023",13,13,0
@@ -1669,14 +1669,14 @@
 "1668","curlew_patch_reef","aten","21_to_40_cm","Jun 2024",2,0,0
 "1669","curlew_patch_reef","aten","21_to_40_cm","May 2022",6,0,0
 "1670","curlew_patch_reef","aten","21_to_40_cm","Nov 2023",23,23,0
-"1671","curlew_patch_reef","aten","21_to_40_cm",NA,0,0,0
+"1671","curlew_patch_reef","aten","21_to_40_cm","Oct 2019",0,0,0
 "1672","curlew_patch_reef","aten","41_to_80_cm","Dec 2022",5,0,0
 "1673","curlew_patch_reef","aten","41_to_80_cm","Dec 2023",2,2,0
 "1674","curlew_patch_reef","aten","41_to_80_cm","Feb 2024",3,3,0
 "1675","curlew_patch_reef","aten","41_to_80_cm","Jan 2024",6,6,0
 "1676","curlew_patch_reef","aten","41_to_80_cm","May 2022",4,0,0
 "1677","curlew_patch_reef","aten","41_to_80_cm","Nov 2023",17,17,0
-"1678","curlew_patch_reef","aten","41_to_80_cm",NA,0,0,0
+"1678","curlew_patch_reef","aten","41_to_80_cm","Oct 2019",0,0,0
 "1679","curlew_patch_reef","aten","5_to_10_cm","Apr 2024",13,0,0
 "1680","curlew_patch_reef","aten","5_to_10_cm","Aug 2024",5,2,0
 "1681","curlew_patch_reef","aten","5_to_10_cm","Dec 2022",21,0,0
@@ -1686,7 +1686,7 @@
 "1685","curlew_patch_reef","aten","5_to_10_cm","Jun 2024",39,0,0
 "1686","curlew_patch_reef","aten","5_to_10_cm","May 2022",3,0,0
 "1687","curlew_patch_reef","aten","5_to_10_cm","Nov 2023",7,7,0
-"1688","curlew_patch_reef","aten","5_to_10_cm",NA,0,0,0
+"1688","curlew_patch_reef","aten","5_to_10_cm","Oct 2019",0,0,0
 "1689","curlew_patch_reef","aten","Total","Apr 2024",36,0,0
 "1690","curlew_patch_reef","aten","Total","Aug 2024",45,0,0
 "1691","curlew_patch_reef","aten","Total","Dec 2022",66,0,0
@@ -1717,7 +1717,7 @@
 "1716","curlew_patch_reef","aten","over_80_cm","Feb 2024",0,0,0
 "1717","curlew_patch_reef","aten","over_80_cm","May 2022",3,0,0
 "1718","curlew_patch_reef","aten","over_80_cm","Nov 2023",5,5,0
-"1719","curlew_patch_reef","aten","over_80_cm",NA,0,0,0
+"1719","curlew_patch_reef","aten","over_80_cm","Oct 2019",0,0,0
 "1720","curlew_patch_reef","cnat","11_to_20_cm","Nov 2023",0,0,0
 "1721","curlew_patch_reef","cnat","21_to_40_cm","Nov 2023",0,0,0
 "1722","curlew_patch_reef","cnat","41_to_80_cm","Nov 2023",0,0,0
@@ -1754,7 +1754,7 @@
 "1753","curlew_patch_reef","dsto","juveniles_1_to_4_cm","Nov 2023",0,0,0
 "1754","curlew_patch_reef","dsto","over_80_cm","May 2022",0,0,0
 "1755","curlew_patch_reef","dsto","over_80_cm","Nov 2023",0,0,0
-"1756","curlew_patch_reef","dstr","21_to_40_cm",NA,0,0,0
+"1756","curlew_patch_reef","dstr","21_to_40_cm","Oct 2019",0,0,0
 "1757","curlew_patch_reef","efas","11_to_20_cm","Nov 2023",0,0,0
 "1758","curlew_patch_reef","efas","21_to_40_cm","Nov 2023",0,0,0
 "1759","curlew_patch_reef","efas","41_to_80_cm","Nov 2023",0,0,0
@@ -1767,12 +1767,12 @@
 "1766","curlew_patch_reef","hcuc","21_to_40_cm","Dec 2023",0,0,0
 "1767","curlew_patch_reef","hcuc","41_to_80_cm","Dec 2023",0,0,0
 "1768","curlew_patch_reef","hcuc","5_to_10_cm","Dec 2023",0,0,0
-"1769","curlew_patch_reef","hcuc","5_to_10_cm",NA,0,0,0
+"1769","curlew_patch_reef","hcuc","5_to_10_cm","Oct 2019",0,0,0
 "1770","curlew_patch_reef","hcuc","Total","Dec 2023",3,0,0
 "1771","curlew_patch_reef","hcuc","isolate_1_to_4_cm","Dec 2023",2,2,0
 "1772","curlew_patch_reef","hcuc","juveniles_1_to_4_cm","Dec 2023",0,0,0
 "1773","curlew_patch_reef","hcuc","over_80_cm","Dec 2023",0,0,0
-"1774","curlew_patch_reef","mali","5_to_10_cm",NA,0,0,0
+"1774","curlew_patch_reef","mali","5_to_10_cm","Oct 2019",0,0,0
 "1775","curlew_patch_reef","mcav","11_to_20_cm","Apr 2024",1,0,0
 "1776","curlew_patch_reef","mcav","11_to_20_cm","Aug 2024",2,0,0
 "1777","curlew_patch_reef","mcav","11_to_20_cm","Dec 2022",0,0,0
@@ -1845,7 +1845,7 @@
 "1844","curlew_patch_reef","oann","11_to_20_cm","Jun 2024",1,0,0
 "1845","curlew_patch_reef","oann","11_to_20_cm","May 2022",3,0,0
 "1846","curlew_patch_reef","oann","11_to_20_cm","Nov 2023",3,1,0
-"1847","curlew_patch_reef","oann","11_to_20_cm",NA,0,0,0
+"1847","curlew_patch_reef","oann","11_to_20_cm","Oct 2019",0,0,0
 "1848","curlew_patch_reef","oann","21_to_40_cm","Apr 2024",8,0,0
 "1849","curlew_patch_reef","oann","21_to_40_cm","Aug 2024",1,1,0
 "1850","curlew_patch_reef","oann","21_to_40_cm","Dec 2022",2,0,0
@@ -1854,7 +1854,7 @@
 "1853","curlew_patch_reef","oann","21_to_40_cm","Jun 2024",3,0,2
 "1854","curlew_patch_reef","oann","21_to_40_cm","May 2022",3,0,0
 "1855","curlew_patch_reef","oann","21_to_40_cm","Nov 2023",5,1,2
-"1856","curlew_patch_reef","oann","21_to_40_cm",NA,0,0,0
+"1856","curlew_patch_reef","oann","21_to_40_cm","Oct 2019",0,0,0
 "1857","curlew_patch_reef","oann","41_to_80_cm","Apr 2024",1,0,0
 "1858","curlew_patch_reef","oann","41_to_80_cm","Dec 2022",0,0,0
 "1859","curlew_patch_reef","oann","41_to_80_cm","Dec 2023",6,0,0
@@ -1919,7 +1919,7 @@
 "1918","curlew_patch_reef","ofav","41_to_80_cm","Jun 2024",1,0,0
 "1919","curlew_patch_reef","ofav","41_to_80_cm","May 2022",0,0,0
 "1920","curlew_patch_reef","ofav","41_to_80_cm","Nov 2023",3,0,1
-"1921","curlew_patch_reef","ofav","41_to_80_cm",NA,0,0,0
+"1921","curlew_patch_reef","ofav","41_to_80_cm","Oct 2019",0,0,0
 "1922","curlew_patch_reef","ofav","5_to_10_cm","Apr 2024",1,0,0
 "1923","curlew_patch_reef","ofav","5_to_10_cm","Aug 2024",2,0,0
 "1924","curlew_patch_reef","ofav","5_to_10_cm","Dec 2022",0,0,0
@@ -1975,7 +1975,7 @@
 "1974","curlew_patch_reef","past","11_to_20_cm","Jun 2024",10,0,1
 "1975","curlew_patch_reef","past","11_to_20_cm","May 2022",2,0,0
 "1976","curlew_patch_reef","past","11_to_20_cm","Nov 2023",23,19,0
-"1977","curlew_patch_reef","past","11_to_20_cm",NA,0,0,0
+"1977","curlew_patch_reef","past","11_to_20_cm","Oct 2019",0,0,0
 "1978","curlew_patch_reef","past","21_to_40_cm","Apr 2024",1,0,0
 "1979","curlew_patch_reef","past","21_to_40_cm","Aug 2024",3,0,0
 "1980","curlew_patch_reef","past","21_to_40_cm","Dec 2022",1,0,0
@@ -1997,7 +1997,7 @@
 "1996","curlew_patch_reef","past","5_to_10_cm","Jun 2024",26,0,1
 "1997","curlew_patch_reef","past","5_to_10_cm","May 2022",5,0,0
 "1998","curlew_patch_reef","past","5_to_10_cm","Nov 2023",64,41,0
-"1999","curlew_patch_reef","past","5_to_10_cm",NA,0,0,0
+"1999","curlew_patch_reef","past","5_to_10_cm","Oct 2019",0,0,0
 "2000","curlew_patch_reef","past","Total","Apr 2024",61,0,0
 "2001","curlew_patch_reef","past","Total","Aug 2024",53,0,0
 "2002","curlew_patch_reef","past","Total","Dec 2022",36,0,0
@@ -2016,7 +2016,7 @@
 "2015","curlew_patch_reef","past","isolate_1_to_4_cm","Jun 2024",3,0,0
 "2016","curlew_patch_reef","past","isolate_1_to_4_cm","May 2022",4,0,0
 "2017","curlew_patch_reef","past","isolate_1_to_4_cm","Nov 2023",3,3,0
-"2018","curlew_patch_reef","past","isolate_1_to_4_cm",NA,0,0,0
+"2018","curlew_patch_reef","past","isolate_1_to_4_cm","Oct 2019",0,0,0
 "2019","curlew_patch_reef","past","juveniles_1_to_4_cm","Apr 2024",25,0,0
 "2020","curlew_patch_reef","past","juveniles_1_to_4_cm","Aug 2024",25,0,0
 "2021","curlew_patch_reef","past","juveniles_1_to_4_cm","Dec 2022",1,0,0
@@ -2040,13 +2040,13 @@
 "2039","curlew_patch_reef","pdig","11_to_20_cm","Jun 2024",4,0,1
 "2040","curlew_patch_reef","pdig","11_to_20_cm","May 2022",6,0,0
 "2041","curlew_patch_reef","pdig","11_to_20_cm","Nov 2023",14,13,0
-"2042","curlew_patch_reef","pdig","11_to_20_cm",NA,0,0,0
+"2042","curlew_patch_reef","pdig","11_to_20_cm","Oct 2019",0,0,0
 "2043","curlew_patch_reef","pdig","21_to_40_cm","Dec 2022",2,0,0
 "2044","curlew_patch_reef","pdig","21_to_40_cm","Dec 2023",0,0,0
 "2045","curlew_patch_reef","pdig","21_to_40_cm","Feb 2024",0,0,0
 "2046","curlew_patch_reef","pdig","21_to_40_cm","May 2022",0,0,0
 "2047","curlew_patch_reef","pdig","21_to_40_cm","Nov 2023",1,0,0
-"2048","curlew_patch_reef","pdig","21_to_40_cm",NA,0,0,0
+"2048","curlew_patch_reef","pdig","21_to_40_cm","Oct 2019",0,0,0
 "2049","curlew_patch_reef","pdig","41_to_80_cm","Dec 2022",0,0,0
 "2050","curlew_patch_reef","pdig","41_to_80_cm","Dec 2023",0,0,0
 "2051","curlew_patch_reef","pdig","41_to_80_cm","Feb 2024",0,0,0
@@ -2061,7 +2061,7 @@
 "2060","curlew_patch_reef","pdig","5_to_10_cm","Jun 2024",27,1,5
 "2061","curlew_patch_reef","pdig","5_to_10_cm","May 2022",6,0,0
 "2062","curlew_patch_reef","pdig","5_to_10_cm","Nov 2023",20,17,0
-"2063","curlew_patch_reef","pdig","5_to_10_cm",NA,0,0,0
+"2063","curlew_patch_reef","pdig","5_to_10_cm","Oct 2019",0,0,0
 "2064","curlew_patch_reef","pdig","Total","Apr 2024",40,0,0
 "2065","curlew_patch_reef","pdig","Total","Aug 2024",37,0,0
 "2066","curlew_patch_reef","pdig","Total","Dec 2022",39,0,0
@@ -2080,7 +2080,7 @@
 "2079","curlew_patch_reef","pdig","isolate_1_to_4_cm","Jun 2024",5,0,5
 "2080","curlew_patch_reef","pdig","isolate_1_to_4_cm","May 2022",1,0,0
 "2081","curlew_patch_reef","pdig","isolate_1_to_4_cm","Nov 2023",7,5,0
-"2082","curlew_patch_reef","pdig","isolate_1_to_4_cm",NA,0,0,0
+"2082","curlew_patch_reef","pdig","isolate_1_to_4_cm","Oct 2019",0,0,0
 "2083","curlew_patch_reef","pdig","juveniles_1_to_4_cm","Apr 2024",1,0,0
 "2084","curlew_patch_reef","pdig","juveniles_1_to_4_cm","Aug 2024",8,0,0
 "2085","curlew_patch_reef","pdig","juveniles_1_to_4_cm","Dec 2022",0,0,0
@@ -2197,7 +2197,7 @@
 "2196","curlew_patch_reef","ssid","11_to_20_cm","Jun 2024",1,0,1
 "2197","curlew_patch_reef","ssid","11_to_20_cm","May 2022",4,0,0
 "2198","curlew_patch_reef","ssid","11_to_20_cm","Nov 2023",10,5,0
-"2199","curlew_patch_reef","ssid","11_to_20_cm",NA,0,0,0
+"2199","curlew_patch_reef","ssid","11_to_20_cm","Oct 2019",0,0,0
 "2200","curlew_patch_reef","ssid","21_to_40_cm","Apr 2024",4,0,0
 "2201","curlew_patch_reef","ssid","21_to_40_cm","Aug 2024",7,0,2
 "2202","curlew_patch_reef","ssid","21_to_40_cm","Dec 2022",12,0,0
@@ -2207,7 +2207,7 @@
 "2206","curlew_patch_reef","ssid","21_to_40_cm","Jun 2024",2,0,2
 "2207","curlew_patch_reef","ssid","21_to_40_cm","May 2022",11,0,0
 "2208","curlew_patch_reef","ssid","21_to_40_cm","Nov 2023",17,6,5
-"2209","curlew_patch_reef","ssid","21_to_40_cm",NA,0,0,0
+"2209","curlew_patch_reef","ssid","21_to_40_cm","Oct 2019",0,0,0
 "2210","curlew_patch_reef","ssid","41_to_80_cm","Apr 2024",4,0,0
 "2211","curlew_patch_reef","ssid","41_to_80_cm","Aug 2024",3,1,2
 "2212","curlew_patch_reef","ssid","41_to_80_cm","Dec 2022",5,0,0
@@ -2217,7 +2217,7 @@
 "2216","curlew_patch_reef","ssid","41_to_80_cm","Jun 2024",2,0,0
 "2217","curlew_patch_reef","ssid","41_to_80_cm","May 2022",2,0,0
 "2218","curlew_patch_reef","ssid","41_to_80_cm","Nov 2023",6,4,1
-"2219","curlew_patch_reef","ssid","41_to_80_cm",NA,0,0,0
+"2219","curlew_patch_reef","ssid","41_to_80_cm","Oct 2019",0,0,0
 "2220","curlew_patch_reef","ssid","5_to_10_cm","Apr 2024",2,0,0
 "2221","curlew_patch_reef","ssid","5_to_10_cm","Aug 2024",10,1,0
 "2222","curlew_patch_reef","ssid","5_to_10_cm","Dec 2022",2,0,0
