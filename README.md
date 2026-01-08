@@ -99,7 +99,7 @@
     
 #### [Stats](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats)
 - *very much in progress* 
-- goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size) \
+- goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size)
 <br>
 
 ###### GLMMs 
