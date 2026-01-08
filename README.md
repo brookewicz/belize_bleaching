@@ -22,30 +22,30 @@
 - *ct5km_climatology_v3.1.nc*: used to extract historical MMM 
     - input for [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
 ##### output
-    - *coords_t1_t6*: 
-        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb), input for [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
-    - *logger_raw*: all raw logger data combined (all dates and sites)
-        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
-    - *logger_cleaned*: after logger data was combined, abnormalities and data error were removed to make this clean version
-        - exported from [*data_analysis/logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/logger_data.ipynb)
-    - *logger_summary*: logger data summarised: monthly mean, median, range for each site 
-        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
-    - *daily_summary_logger*: logger data summarised: daily mean, median, range for each site 
-        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
-    - *dhw* - downloaded NOAA CRW DHW data for all sites 2019-sep 2025 (to match when we have logger data) 
-        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
-    - *sst*: downloaded NOAA SST data for all sites 2019-sep 2025 (to match when we have logger data)
-        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
-    - *sst_dhw_combined*: sst and dhw combined to one csv 
-    - *mmm_all*: MMM for each site 
-        - exported from [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
-    - *insitudhw/*
-        - dir contains all insitu dhw csvs individually 
-        - exported from [*InSituDHW*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb)
+- *coords_t1_t6*: 
+    - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb), input for [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
+- *logger_raw*: all raw logger data combined (all dates and sites)
+    - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+- *logger_cleaned*: after logger data was combined, abnormalities and data error were removed to make this clean version
+    - exported from [*data_analysis/logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/logger_data.ipynb)
+- *logger_summary*: logger data summarised: monthly mean, median, range for each site 
+    - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+- *daily_summary_logger*: logger data summarised: daily mean, median, range for each site 
+    - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+- *dhw* - downloaded NOAA CRW DHW data for all sites 2019-sep 2025 (to match when we have logger data) 
+    - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
+- *sst*: downloaded NOAA SST data for all sites 2019-sep 2025 (to match when we have logger data)
+    - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
+- *sst_dhw_combined*: sst and dhw combined to one csv 
+- *mmm_all*: MMM for each site 
+    - exported from [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
+- *insitudhw/*
+    - dir contains all insitu dhw csvs individually 
+    - exported from [*InSituDHW*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb)
 
 ### [Scripts](https://github.com/brookewicz/belize_bleaching/tree/main/scripts)
 
-#### [PQs]
+#### [PQs](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb)
 - data visualizations of photoquadrat data. analysis of photoquadrats was done in coralnet
 - *coralnet-2022* - using 2022-> 2024 data. *scoring of 2022 and 2025 pqs are still in progress in coralnet*
     - outputs *species_cover.csv* in [/stats/input_dfs](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats/input_dfs), *pct_cover_generalt4* and *stony_totalclb* in [/plots](https://github.com/brookewicz/belize_bleaching/tree/main/plots/pqs)
@@ -53,7 +53,7 @@
 #### [Survey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/survey)
 - cleanup and data visualizations of survey data (2019 - 2024)
 - raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples) \
-\
+<br>
 - *survey_cleanup* - clean up of raw survey data (conditions and demographics, results in combined_summary.csv that is used further in analysis scripts)
     - outputs: *demo_clean.csv*, *condition_clean.csv*, *combined_summary.csv*, *combined_summary_immunesites.csv* in 'data/survey'
 - *qc_survey* - investigate why Feb survey numbers were so much lower than other months. decided to remove this month. 
@@ -66,7 +66,7 @@
     - outputs: *'scripts/stats/input_dfs/survey_sp_comp.csv'* and survey plots 
 
 #### [Sankey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/sankey)
-- *done* (for the most part)
+- **Done** (for the most part)
 - individual fate tracking
 - sankey plots of tagged and immune (subset of tagged) corals
     - *tagged_all-locations* are facetted by location in addition to spp 
