@@ -1,55 +1,151 @@
 # Belize Bleaching 
 - analysis of bleaching data from 2023 heatwave of belize coral populations
 - raw data comes from https://github.com/sagw/SCTLD_samples 
+- README last updated: 01/08/2025
 
 ## File Directory:
 ### [data](https://github.com/brookewicz/belize_bleaching/tree/main/data)
-- **survey**
+#### survey
     - *condition_clean*: conditions part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
-  
     - *demo_clean*: demographics part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
+        - both exported from [*survey_cleanup*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/survey_cleanup.ipynb)
     - *combined_summary* - combined and cleaned survey data -> use further in analysis
-        - exported from [*survey_cleanup*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/survey_cleanup.ipynb), input for [*cbc_survey*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/cbc_survey.ipynb)
-- **temp**
-    - *all_dhw* - downloaded NOAA CRW DHW data for all sites 2022-sep 2025 (script in DHW-Copy1.ipynb)
+        - exported from [*survey_cleanup*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/survey_cleanup.ipynb), input for most survey scripts incl [*cbc_survey*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/cbc_survey.ipynb)
+    - *date_percents_long.csv*: survey summarized into total bleaching, paling, disease prevalence for each month year 
+        - exported from [*CRWtemp_plots*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/CRWtemp_plots.ipynb)
+    - *survey_tempsummary.csv*: combined survey and monthly sst & dhw data 
+        - exported from [*CRWtemp_plots*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/CRWtemp_plots.ipynb)
+#### temp
+##### input
+    - */logger*: raw env_logger data from each site. (T5 was lost so temp data comes from HOBO DO logger)
+        - input for [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+    - *ct5km_climatology_v3.1.nc*: used to extract historical MMM 
+        - input for [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
+##### output
+    - *coords_t1_t6*: 
+        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb), input for [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
+    - *logger_raw*: all raw logger data combined (all dates and sites)
+        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+    - *logger_cleaned*: after logger data was combined, abnormalities and data error were removed to make this clean version
+        - exported from [*data_analysis/logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/logger_data.ipynb)
+    - *logger_summary*: logger data summarised: monthly mean, median, range for each site 
+        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+    - *daily_summary_logger*: logger data summarised: daily mean, median, range for each site 
+        - exported from [*temp_logger_data*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/temp_logger_data.ipynb)
+    - *dhw* - downloaded NOAA CRW DHW data for all sites 2019-sep 2025 (to match when we have logger data) 
+        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
+    - *sst*: downloaded NOAA SST data for all sites 2019-sep 2025 (to match when we have logger data)
+        - exported from [*dhw-sst-downloads*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/dhw-sst-downloads.ipynb)
+    - *sst_dhw_combined*: sst and dhw combined to one csv 
+    - *mmm_all*: MMM for each site 
+        - exported from [*extract_mmm*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_upload/extract_mmm.ipynb)
+    - *insitudhw/*
+        - dir contains all insitu dhw csvs individually 
+        - exported from [*InSituDHW*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb)
 
 ### [scripts](https://github.com/brookewicz/belize_bleaching/tree/main/scripts)
-- **surveys**
+
+#### [pqs]
+    - data visualizations of photoquadrat data. analysis of photoquadrats was done in coralnet
+    - *coralnet-2022* - using 2022-> 2024 data. *scoring of 2022 and 2025 pqs are still in progress in coralnet*
+        - outputs *species_cover.csv* in [/stats/input_dfs](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats/input_dfs), *pct_cover_generalt4* and *stony_totalclb* in [/plots](https://github.com/brookewicz/belize_bleaching/tree/main/plots/pqs)
+
+#### [survey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/survey)
     - cleanup and data visualizations of survey data (2019 - 2024)
     - raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples)
-
+##### Notebooks
     - *survey_cleanup* - clean up of raw survey data (conditions and demographics, results in combined_summary.csv that is used further in analysis scripts)
+        - outputs: *demo_clean.csv*, *condition_clean.csv*, *combined_summary.csv*, *combined_summary_immunesites.csv* in 'data/survey'
+    - *qc_survey* - investigate why Feb survey numbers were so much lower than other months. decided to remove this month. 
+    - *survey_peakclb* - Plots during peak bleaching...can probably delete. I think this is a replicate of plots in
     - *SurveySummary* - overview of locations: comparing species composition
-    - *cbc_survey* - (*in progress*) currently has all the survey analysis plots 
-- **sankey**
-    - sankey plots of tagged and immune (subset of tagged) corals
+    - *PieCharts_survey* - line and pie charts of survey data - total and percent bleached over time for each spp 
+    - *PieCharts_survey-2019* - same as above but using all data from 2019  
+    - *cbc_survey-all_sites* - mostly boxplots using full sites (not just T1-T6)
+    - ***cbc_survey-small_del*** - Main survey analysis plots
+        - outputs: *'scripts/stats/input_dfs/survey_sp_comp.csv'* and survey plots 
+
+#### [sankey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/sankey)
+    - *done* (for the most part)
     - individual fate tracking
-- **temp**
-    - *all_dhw_sst* - 2022-2024 dhw and sst downloaded from NOAA CRW 
-    - *DHW* -  download NOAA dhw and sst data for sampling dates only. don't think I will be using..
-
-    - *temp_plots* & *temp_plots_withoutpre2023* - (*in progress*) plots of dhw and sst 
-    - *temp_logger_data* - (*in progress*) upload temperature logger data from SCTLD_samples github
-
-- **summaries**
-    - *might be getting rid of. trying to transition everything to cbc_survey*
-    - Data_summary_stats: data visualization overview (for biostats class)
-    - data_overview: original data vis overview (from matt script)
-
-- **coralnet**
-    -  *in progress*
-    -  download coralnet bleaching data
-    -  goal: analyze changes in percent cover and species composition (incl. coral species and benthic functional groups) before and after heatwave
+    - sankey plots of tagged and immune (subset of tagged) corals
+        - *tagged_all-locations* are facetted by location in addition to spp 
     
-- **models**
-    - *in progress* 
-    - glmms 
-    - goal: analyze factors of bleaching (species, life history, size, location, temp) and their significance to bleaching prevalence 
-    - (see below in Biostats section)
+
+#### [temp](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/temp)
+##### data_upload
+    - *dhw-sst-downloads* - 2019-2025 dhw and sst downloaded from NOAA CRW 
+        - outputs *dhw.csv*,*sst.csv* in [/temp/output](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output)
+    - *extract_mmm* - extract historical Maximum Monthly Mean (MMM) for each site T1 - T6 
+        - outputs *mmm_all.csv* 
+    - *temp_logger_data* - upload temperature logger data from SCTLD_samples github
+        - outputs of all logger files (except *logger_cleaned.csv*) in [/temp/output](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output)
+
+##### data_analysis
+    - *logger_data* - clean and visualize temp logger data 
+        - outputs *logger_cleaned.csv* and *daily_summary_logger.csv*
+    - *CRWtemp_plots* - plots of dhw and sst with survey data 
+        - outputs *sst_dhw_combined.csv*, *date_percents_long.csv*, *survey_tempsummary.csv* in /data/ and plots in [/plots/temp/](https://github.com/brookewicz/belize_bleaching/tree/main/plots/temp)
+    - *InSituDHW* - calculate insitu dhws 
+        - outputs in [/insitudhw](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output/insitudhw) and *logger_filtered.csv*
+    - *compare-insitu* - continuation of *InSituDHW*, compares dhw measurements 
+    - *intervals* - investigate logging intervals 
+    - *hourlydhw* - (using *intervals*) calculate insitu dhw by using hourly logs instead of daily temps
+
+#### [summaries](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/summaries)
+    - *might be getting rid of. trying to transition everything to cbc_survey*
+    - *Data_summary_stats*: data visualization overview (for biostats class). data distribition trends
+    
+#### [stats](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats)
+    - *very much in progress* 
+    - goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size)
+##### Notebooks
+###### GLMMs 
+    - *glmm_q1* 
+        - glmm analyzing relationship between dhw and bleaching prevalence (using coral survey data)
+            - also compares insitu dhws (from (*InSituDHW.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb])
+        - input data: 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
+        - more details on Q1 found (here)[https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data]
+    - *glmm_q1-top10sp*
+        - same as *glmm_q1* except only used the top 10 most abundant species 
+###### NMDS
+    - *nmds*
+        - community shifts from the heatwave/bleaching event (uses photoquadrat data) (Q4)[https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#4-how-does-bleaching-shift--community-composition]
+        - input data: 'input_dfs/species_cover.csv' 
+##### Input_dfs
+    - *dhw_all_long.csv* exported from (*scripts/InSituDHW.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb]
+        - used in GLMMs
+    - *species_cover.csv* exported from (*scripts/coralnet-2022.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb]
+    - *survey_sp_comp.csv* exported from ...idk where this came from 
   
-## Biostats:
-- important script files:
-    - glm (mostly just testing things, not using these models)
-    - glmm - using bleaching count data and negative binomial 
-    - glmm_proportion - using proportion data and binomial
-    - glmm_proportion_dhw - proportion data with dhw instead of logger data 
+
+
+
+
+### [plots](https://github.com/brookewicz/belize_bleaching/tree/main/plots)
+#### pqs 
+- from [*coralnet-2022*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb)
+- *plot_filtered* edited in ppt
+#### stats
+- PRELIM emmeans plots from [*glmm_q1.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/stats/glmm_q1.ipynb)
+
+#### survey
+- spp conditions over time from [*cbc_survey-small_del.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/cbc_survey-small_del.ipynb)
+- immune/linepie plots from [*PieCharts_survey-2019.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/PieCharts_survey-2019.ipynb)
+
+#### tagged
+- species tissue loss. Made by Tristin Henson in R 
+- *sankey_immune* from [*tagged_immune.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/sankey/tagged_immune.ipynb)
+
+#### temp
+- dhw & condition prevalence plots from [*CRWtemp_plots.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/CRWtemp_plots.ipynb)
+
+### leah_data
+- transfer of 2019 and 2022 coral survey (conditions and demographics) from Leah
+- this has now been saved in https://github.com/sagw/SCTLD_samples 
+- ...can probably delete
+
+### matt_data 
+- Matt Doherty test scripts of our data 
+- currently am not using this
+- ...can probably delete 
