@@ -52,8 +52,9 @@
 
 #### [Survey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/survey)
 - cleanup and data visualizations of survey data (2019 - 2024)
-- raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples)\
-  
+- raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples)
+<br>
+<br>
 - *survey_cleanup* - clean up of raw survey data (conditions and demographics, results in combined_summary.csv that is used further in analysis scripts)
     - outputs: *demo_clean.csv*, *condition_clean.csv*, *combined_summary.csv*, *combined_summary_immunesites.csv* in 'data/survey'
 - *qc_survey* - investigate why Feb survey numbers were so much lower than other months. decided to remove this month. 
@@ -71,7 +72,6 @@
 - sankey plots of tagged and immune (subset of tagged) corals
     - *tagged_all-locations* are facetted by location in addition to spp 
     
-
 #### [Temp](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/temp)
 ##### data_upload
 - *dhw-sst-downloads* - 2019-2025 dhw and sst downloaded from NOAA CRW 
@@ -99,23 +99,23 @@
 #### [Stats](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats)
 - *very much in progress* 
 - goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size) \
-\
+<br>
 ###### GLMMs 
 - *glmm_q1* 
     - glmm analyzing relationship between dhw and bleaching prevalence (using coral survey data)
-        - also compares insitu dhws (from (*InSituDHW.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb])
+        - also compares insitu dhws (from [*InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb))
     - input data: 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
-    - more details on Q1 found (here)[https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data]
+    - more details on Q1 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data)
 - *glmm_q1-top10sp*
     - same as *glmm_q1* except only used the top 10 most abundant species 
 ###### NMDS
 - *nmds*
-    - community shifts from the heatwave/bleaching event (uses photoquadrat data) (Q4)[https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#4-how-does-bleaching-shift--community-composition]
+    - community shifts from the heatwave/bleaching event (uses photoquadrat data) for [Q4](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#4-how-does-bleaching-shift--community-composition)
     - input data: 'input_dfs/species_cover.csv' 
 ##### Input_dfs
-- *dhw_all_long.csv* exported from (*scripts/InSituDHW.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb]
+- *dhw_all_long.csv* exported from [*scripts/InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb)
     - used in GLMMs
-- *species_cover.csv* exported from (*scripts/coralnet-2022.ipynb*)[https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb]
+- *species_cover.csv* exported from [*scripts/coralnet-2022.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb)
 - *survey_sp_comp.csv* exported from ...idk where this came from 
   
 
