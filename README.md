@@ -100,6 +100,7 @@
 - *very much in progress* 
 - goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size) \
 <br>
+
 ###### GLMMs 
 - *glmm_q1* 
     - glmm analyzing relationship between dhw and bleaching prevalence (using coral survey data)
