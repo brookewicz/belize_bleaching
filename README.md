@@ -55,6 +55,7 @@
 - raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples)
 <br>
 <br>
+
 - *survey_cleanup* - clean up of raw survey data (conditions and demographics, results in combined_summary.csv that is used further in analysis scripts)
     - outputs: *demo_clean.csv*, *condition_clean.csv*, *combined_summary.csv*, *combined_summary_immunesites.csv* in 'data/survey'
 - *qc_survey* - investigate why Feb survey numbers were so much lower than other months. decided to remove this month. 
