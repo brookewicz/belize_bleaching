@@ -85,13 +85,23 @@
 ##### data_analysis
 - *logger_data* - clean and visualize temp logger data 
     - outputs *logger_cleaned.csv* and *daily_summary_logger.csv*
+    - map of coordinates - sst vs insitu is at bottom of nb 
 - *CRWtemp_plots* - plots of dhw and sst with survey data 
     - outputs *sst_dhw_combined.csv*, *date_percents_long.csv*, *survey_tempsummary.csv* in /data/ and plots in [/plots/temp/](https://github.com/brookewicz/belize_bleaching/tree/main/plots/temp)
 - *InSituDHW* - calculate insitu dhws 
-    - outputs in [/insitudhw](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output/insitudhw) and *logger_filtered.csv*
+    - outputs in [/insitudhw](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output/insitudhw) and *logger_filtered.csv*, and *temp_scatterplots/*
 - *compare-insitu* - continuation of *InSituDHW*, compares dhw measurements 
 - *intervals* - investigate logging intervals 
 - *hourlydhw* - (using *intervals*) calculate insitu dhw by using hourly logs instead of daily temps
+
+###### temp_scatterplots 
+- Insitu vs NOAA SST temperature scatterplots 
+- from *InSituDHW.ipynb*
+
+######  testingdhwcalc
+- excel spreadsheets used to manually calculate hs_sums and confirm dhw is being calculated correctly 
+- temporary -> will be deleted
+- dfs from *InSituDHW* and *compare-insitu*
 
 #### [Summaries](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/summaries)
 - *might be getting rid of. trying to transition everything to cbc_survey*
