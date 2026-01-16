@@ -42,6 +42,7 @@
 - *insitudhw/*
     - dir contains all insitu dhw csvs individually 
     - exported from [*InSituDHW*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb)
+- *logger_filtered* ...idk what this is. it is from InSituDHW
 
 ### [Scripts](https://github.com/brookewicz/belize_bleaching/tree/main/scripts)
 
