@@ -9,7 +9,8 @@
 - *condition_clean*: conditions part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
 - *demo_clean*: demographics part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
     - both exported from [*survey_cleanup*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/survey_cleanup.ipynb)
-- *combined_summary* - combined and cleaned survey data -> use further in analysis
+- *combined_summary* - (all and immune sites only) combined and cleaned survey data -> use further in analysis
+    - 'demo_count' col is total counts per row, all other numeric cols are condition counts per row
     - exported from [*survey_cleanup*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/survey_cleanup.ipynb), input for most survey scripts incl [*cbc_survey*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/survey/cbc_survey.ipynb)
 - *date_percents_long.csv*: survey summarized into total bleaching, paling, disease prevalence for each month year 
     - exported from [*CRWtemp_plots*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/CRWtemp_plots.ipynb)
