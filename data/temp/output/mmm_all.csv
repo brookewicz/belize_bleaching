@@ -1,7 +1,3 @@
-"","site_name","lat_index","lon_index","mmm","site_latitude","site_longitude","noaa_latitude","noaa_longitude"
-"1","bread_and_butter_patch",1465,1837,28.9099993538111,16.771429,-88.16363,16.775,-88.175
-"2","cbc_30_north",1464,1839,28.8799993544817,16.80406667,-88.07897,16.825,-88.075
-"3","cbc_lagoon_reef",1464,1839,28.8799993544817,16.80863,-88.0862,16.825,-88.075
-"4","curlew_patch_reef",1465,1838,28.8999993540347,16.78,-88.1012,16.775,-88.125
-"5","hangman",1464,1837,28.9199993535876,16.8245,-88.15062,16.825,-88.175
-"6","south_reef_30_north",1465,1839,28.8799993544817,16.77986667,-88.07665,16.775,-88.075
+version https://git-lfs.github.com/spec/v1
+oid sha256:8e01f5dc97e1f6b4da3cc58067dda9aea3a48de75e7432e245d7fefba3a02cbb
+size 612

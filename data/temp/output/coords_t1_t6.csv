@@ -1,7 +1,3 @@
-site_name,site_latitude,site_longitude,noaa_latitude,noaa_longitude
-bread_and_butter_patch,16.771429,-88.16363,16.775,-88.175
-cbc_30_north,16.80406667,-88.07897,16.825,-88.075
-cbc_lagoon_reef,16.80863,-88.0862,16.825,-88.075
-curlew_patch_reef,16.78,-88.1012,16.775,-88.125
-hangman,16.8245,-88.15062,16.825,-88.175
-south_reef_30_north,16.77986667,-88.07665,16.775,-88.075
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d3603863f17741e2542838cb8e75b38dbc0f5c63f37cd897b5d8878fd10ac01
+size 371
