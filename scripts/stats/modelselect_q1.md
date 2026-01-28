@@ -1,41 +1,35 @@
 # Model Selection
 Started with dredge with 2 way interaction for all: 
 glmmTMB(cbind(clb_clp, demo_count - clb_clp) ~ crw_dhw + species_code + size_class + crw_dhw:species_code +crw_dhw:size_class + species_code:size_class + (1|location_name),
-	family = binomial,
+	family = betabinomial,
 	data = crw_joined,
 	na.action = na.fail)
 
 CRW - model crw_22
-	 remove size class completely 
-	betabinomial!!
+	remove size class completely 
 
-- in process of switching these to beta binomial since I am stupid - 
 DHW_1a (daily mean mmm) - dhw1a_beta_8
 	remove interactions
-	beta binomial
 
-DHW_1b (daily max mmm) - m1b_56 
-	ZERO INFLATION, remove temp:size
-	still has some violations - dispersion and outlier test significant (dharma)
+DHW_1b (daily max mmm) - dhw1b_beta_8 
+	remove interactions
 
-DHW_1d (night mmm) - m1d_56
-	ZERO INFLATION, remove temp:size
-	still has some violations - dispersion and outlier test significant (dharma)
+DHW_1d (night mmm) - night_beta6
+	remove size and all interactions (just spp)
 
-DHW_2a (daily mean offset) - dhw2a_2way0 
-	ZERO INFLATION, full model 
-	still has some violations - dispersion and outlier test significant (dharma)
+DHW_2a (daily mean offset) - dhw2a_beta6 
+	remove size and all interactions
 
-DHW_2b (daily max offset) - dhw2b_2way0 
-	ZERO INFLATION, full model 
-	still has some violations - dispersion and outlier test significant (dharma)
+DHW_2b (daily max offset) - dhw2b_beta6 
+	remove size and all interactions
 
-DHW_2d ???
+DHW_2d (night mmm offset) - nighto_beta6
+	remove size and all interactions
 
-DHW_3a (hourly mmm) - dhw3a_2way0 
-	ZERO INFLATION, full model 
-	still has some violations - KS test and quantile residual deviations (dharma) 
+DHW_3a (hourly mmm) - dhw3a_beta6
+	remove size and all interactions
 
-DHW_3b (hourly offset) - m3b_56
-	ZERO INFLATION, remove temp:size
-	still has some violations - quantile residual deviations (dharma) 
+
+DHW_3b (hourly mmm offset) - dhw3b_beta22
+	remove size completely 
+	
