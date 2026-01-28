@@ -32,7 +32,7 @@
     - 1% of total missing 
 
 ## Failed Hourly DHW 
-- see here: 
+- see [here](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/hourlydhw.ipynb) under "Investigate failed dhw"
 - curlew and sr30n were the only locations that failed the minimum number of logs to calculate dhw 
 - sr30n has first log at '2022-05-23' however alot of logging NAs during 2022
 - first hourly dhw value calculated for sr30n at 2023-02-27
