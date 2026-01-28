@@ -121,7 +121,12 @@
     - input data: 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
     - more details on Q1 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data)
 - *glmm_q1-top10sp*
-    - same as *glmm_q1* except only used the top 10 most abundant species 
+    - same as *glmm_q1* except only used the top 9 most abundant species 
+        - comparing all dhw measurements with bleaching prevalence -> which is best predictor?
+    - also newer version than glmm_q1 ( after creating hourly insitu and cleaning some data)
+    - input data: *dhw_all.csv* from /input_dfs (which is exported from *compare-insitu.ipynb* but calculations are in *InSituDHW* and *hourlydhw*)
+    - output data: *modelselect_q1* summarises best model for each insitu dhw
+    
 ###### NMDS
 - *nmds*
     - community shifts from the heatwave/bleaching event (uses photoquadrat data) for [Q4](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#4-how-does-bleaching-shift--community-composition)
