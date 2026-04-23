@@ -83,7 +83,8 @@
 - *extract_mmm* - extract historical Maximum Monthly Mean (MMM) for each site T1 - T6 
     - outputs *mmm_all.csv* 
 - *temp_logger_data* - upload temperature logger data from SCTLD_samples github
-    - outputs of all logger files (except *logger_cleaned.csv*) in [/temp/output](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output)
+    - outputs of all logger files (except *logger_cleaned.csv* and *logger_filtered.csv*) in [/temp/output](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output)
+    - have not rerun to incl extra survey reef sites in summary file (bc file paths have changed)
 
 ##### data_analysis
 - *logger_data* - clean and visualize temp logger data 
@@ -94,8 +95,10 @@
 - *InSituDHW* - calculate insitu dhws 
     - outputs in [/insitudhw](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output/insitudhw) and *logger_filtered.csv*, and *temp_scatterplots/*
 - *compare-insitu* - continuation of *InSituDHW*, compares dhw measurements 
-- *intervals* - investigate logging intervals 
+- *intervals* - investigate logging intervals
+    - only includes 6 main sites
 - *hourlydhw* - (using *intervals*) calculate insitu dhw by using hourly logs instead of daily temps
+    - only includes 6 main sites
 
 ###### temp_scatterplots 
 - Insitu vs NOAA SST temperature scatterplots 
