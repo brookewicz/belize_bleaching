@@ -130,6 +130,12 @@
     - also newer version than glmm_q1 ( after creating hourly insitu and cleaning some data)
     - input data: *dhw_all.csv* from /input_dfs (which is exported from *compare-insitu.ipynb* but calculations are in *InSituDHW* and *hourlydhw*)
     - output data: *modelselect_q1* summarises best model for each insitu dhw
+-- *glmm_q1-top10sp-juvs*
+    - same as above but include juveniles
+- *REDOglmm_q1-top10sp*
+    - immune sites only t1-t4
+    - redid above but only kept dates Dec 2022 - Apr 2024 
+    - a previous commit ran this without juveniles
     
 ###### NMDS
 - *nmds*
