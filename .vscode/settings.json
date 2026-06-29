@@ -1,3 +1,7 @@
 {
-    "workbench.colorTheme": "Dark 2026"
+    "workbench.colorTheme": "Solarized Dark",
+    "editor.fontSize": 14,
+    "files.autoSave": "onWindowChange",
+    "editor.defaultFormatter": "GitHub.copilot-chat",
+    "editor.wordWrap": "on"
 }
