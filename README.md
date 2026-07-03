@@ -168,13 +168,3 @@
 
 #### Temp
 - dhw & condition prevalence plots from [*CRWtemp_plots.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/CRWtemp_plots.ipynb)
-
-### leah_data
-- transfer of 2019 and 2022 coral survey (conditions and demographics) from Leah
-- this has now been saved in https://github.com/sagw/SCTLD_samples 
-- ...can probably delete
-
-### matt_data 
-- Matt Doherty test scripts of our data 
-- currently am not using this
-- ...can probably delete 
