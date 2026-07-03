@@ -49,11 +49,13 @@ last updated: May 19, 2026
 ### [Scripts](https://github.com/brookewicz/belize_bleaching/tree/main/scripts)
 
 #### [PQs](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb)
+- last updated: Apr 23, 2026
 - data visualizations of photoquadrat data. analysis of photoquadrats was done in coralnet
 - *coralnet-2022* - using 2022-> 2024 data. *scoring of 2022 and 2025 pqs are still in progress in coralnet*
     - outputs *species_cover.csv* in [/stats/input_dfs](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats/input_dfs), *pct_cover_generalt4* and *stony_totalclb* in [/plots](https://github.com/brookewicz/belize_bleaching/tree/main/plots/pqs)
 
 #### [Survey](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/survey)
+- last updated: Apr 23, 2026
 - cleanup and data visualizations of survey data (2019 - 2024)
 - raw data from [SCTLD_samples](https://github.com/sagw/SCTLD_samples)
 <br>
@@ -77,6 +79,7 @@ last updated: May 19, 2026
     - *tagged_all-locations* are facetted by location in addition to spp 
     
 #### [Temp](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/temp)
+- last updated: Apr 23, 2026
 ##### data_upload
 - *dhw-sst-downloads* - 2019-2025 dhw and sst downloaded from NOAA CRW 
     - outputs *dhw.csv*,*sst.csv* in [/temp/output](https://github.com/brookewicz/belize_bleaching/tree/main/data/temp/output)
@@ -109,9 +112,6 @@ last updated: May 19, 2026
 - temporary -> will be deleted
 - dfs from *InSituDHW* and *compare-insitu*
 
-#### [Summaries](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/summaries)
-- *might be getting rid of. trying to transition everything to cbc_survey*
-- *Data_summary_stats*: data visualization overview (for biostats class). data distribition trends
     
 #### [Stats](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats)
 - last updated: July 3, 2026
