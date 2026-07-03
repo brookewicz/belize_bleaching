@@ -1,10 +1,10 @@
 # Belize Bleaching 
 - analysis of bleaching data from 2023 heatwave of belize coral populations
 - raw data comes from https://github.com/sagw/SCTLD_samples 
-- README last updated: 01/08/2025
 
 ## File Directory:
 ### [Data](https://github.com/brookewicz/belize_bleaching/tree/main/data)
+last updated: May 19, 2026
 #### Survey
 - *condition_clean*: conditions part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
 - *demo_clean*: demographics part of survey data - raw but cleaned up for easier data manipulation (filtered sites T1-T6)
@@ -114,28 +114,65 @@
 - *Data_summary_stats*: data visualization overview (for biostats class). data distribition trends
     
 #### [Stats](https://github.com/brookewicz/belize_bleaching/tree/main/scripts/stats)
-- *very much in progress* 
+- last updated: July 3, 2026
 - goal: analyze impact of heatwave on bleaching, mortality, and community composition of coral populations. Determine how different groups were affected (specie, life history traits, colony size)
 <br>
 
 ###### GLMMs 
-- *glmm_q1* 
-    - glmm analyzing relationship between dhw and bleaching prevalence (using coral survey data)
-        - also compares insitu dhws (from [*InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb))
-    - input data: 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
-    - more details on Q1 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data)
+**Q1: Compare Insitu vs NOAA DHW with effect on bleaching proportion**
+- glmm analyzing relationship between dhw and bleaching prevalence (using coral survey data)
+     - comparing all dhw measurements with bleaching prevalence -> which is best predictor?
+ - more details on Q1 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#1-what-is-the-extent-of-temperature-stress-at-belize-reefs-during-this-heatwave-and-how-do-in-situ-measurements-compare-to-noaa-satellite-data) and summary of model selection process [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#glmm-q1-summary)
+ - input data: 
+    - 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
+    - also compares insitu dhws (from [*InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb))
+    
+*modelselect_q1*
+    - initial selection of model structure from deleted nb gmm_q1-top10sp. This model selection determined which factors and interactions to include in the following scripts 
+
+*glmm_q1-top10sp-juvs*
+    - filtered top 9 species, included juveniles, determined best fit data distribution family
+
+*REDOglmm_q1-top10sp*
+    - immune sites only - 2023 bleaching event
+            - use to compare insitu dhws on bleaching proportion
+    - built upon *glmm_q1-top10sp-juvs*: model structure selection and distribution family tests
+
+*old versions:*
+- *glmm_q1*  
+    - using all species (has been deleted - see commit history) 
+   
 - *glmm_q1-top10sp*
+    - excluding juveniles (has been deleted - see commit history)
     - same as *glmm_q1* except only used the top 9 most abundant species 
-        - comparing all dhw measurements with bleaching prevalence -> which is best predictor?
-    - also newer version than glmm_q1 ( after creating hourly insitu and cleaning some data)
     - input data: *dhw_all.csv* from /input_dfs (which is exported from *compare-insitu.ipynb* but calculations are in *InSituDHW* and *hourlydhw*)
     - output data: *modelselect_q1* summarises best model for each insitu dhw
--- *glmm_q1-top10sp-juvs*
-    - same as above but include juveniles
-- *REDOglmm_q1-top10sp*
-    - immune sites only t1-t4
-    - redid above but only kept dates Dec 2022 - Apr 2024 
-    - a previous commit ran this without juveniles
+
+**Q2: Pattern of Bleaching across species and size classes**
+- more details on Q2 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#2-what-is-the-pattern-of-bleaching-across-species-life-history-groups-and-locations) and summary of model selection process [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#glmm-q2-summary)
+- *REDOglmm_q1-top10sp-fullsites*
+    - use decisions about model structure from Q1 -> apply full dataset to ask questions about general bleaching patterns
+
+**Q3: Pattern of mortality from heat stress across species and size classes**
+- more details on Q3 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#3-what-is-the-pattern-of-mortality-across-species-life-history-groups-and-locations) and and summary of model selection process [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#glmm-q3-summary)
+    - Q3a: What is the pattern of mortality across species and life history traits from severe heat events?
+    - Q3b: how does the community respond to back-to-back bleaching events?
+    - Q3c: pattern of mortality from bleaching across locations?
+
+*glmm_q3*
+- address q3a: tested different fixed effects (current dhw, peak dhw, pre/post heatwave) on survey count data 
+    - see [Obsidian md](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#previous-tests-1) for summary notes 
+
+*glmm_q3-fullsite_peak*
+- after deciding on peak dhw for best heat-related fixed effect (in *glmm_q3 nb*), test on full site dataset
+
+*glmm_q3_SA*
+- convert counts to scaled abundance (rough surface area estimate) and use peak DHW
+- working on addressing Q3a and Q3b (and partially Q3c)
+
+*glmm_q3_SA_nojuv*
+- same exact analysis but remove small colonies <4cm
+
     
 ###### NMDS
 - *nmds*
@@ -152,6 +189,7 @@
 
 
 ### [Plots](https://github.com/brookewicz/belize_bleaching/tree/main/plots)
+last updated: May 19, 2026
 #### PQs 
 - from [*coralnet-2022*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/pqs/coralnet-2022.ipynb)
 - *plot_filtered* edited in ppt
