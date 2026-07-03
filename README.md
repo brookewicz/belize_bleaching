@@ -173,6 +173,15 @@ last updated: May 19, 2026
 *glmm_q3_SA_nojuv*
 - same exact analysis but remove small colonies <4cm
 
+**Q5: How do different species respond to and recover from bleaching?**
+- tagged colony data
+- see [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#glmm-q5-summary) for current model selection and analysis progress
+
+*glmm_q5*
+- start analysis:
+    - effect of dhw on bleaching severity (across spp)
+    - effect of bleaching on tissue loss (across spp)
+
     
 ###### NMDS
 - *nmds*
