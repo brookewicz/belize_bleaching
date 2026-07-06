@@ -127,8 +127,8 @@ last updated: May 19, 2026
     - 'data/survey/combined_summary.csv' and 'scripts/stats/input_dfs/dhw_all_long.csv'
     - also compares insitu dhws (from [*InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb))
     
-*modelselect_q1*
-    - initial selection of model structure from deleted nb gmm_q1-top10sp. This model selection determined which factors and interactions to include in the following scripts 
+*q1_survey_analysis*
+     - finalized bleaching glmm for survey data
 
 *glmm_q1-top10sp-juvs*
     - filtered top 9 species, included juveniles, determined best fit data distribution family
@@ -139,14 +139,16 @@ last updated: May 19, 2026
     - built upon *glmm_q1-top10sp-juvs*: model structure selection and distribution family tests
 
 *old versions:*
-- *glmm_q1*  
-    - using all species (has been deleted - see commit history) 
-   
+*modelselect_q1*
+    - initial selection of model structure from deleted nb gmm_q1-top10sp. This model selection determined which factors and interactions to include in the following scripts 
 - *glmm_q1-top10sp*
     - excluding juveniles (has been deleted - see commit history)
     - same as *glmm_q1* except only used the top 9 most abundant species 
     - input data: *dhw_all.csv* from /input_dfs (which is exported from *compare-insitu.ipynb* but calculations are in *InSituDHW* and *hourlydhw*)
     - output data: *modelselect_q1* summarises best model for each insitu dhw
+- *glmm_q1*  
+    - using all species (has been deleted - see commit history) 
+   
 
 **Q2: Pattern of Bleaching across species and size classes**
 - more details on Q2 found [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Bleaching%20Demographics%20Summary.md#2-what-is-the-pattern-of-bleaching-across-species-life-history-groups-and-locations) and summary of model selection process [here](https://github.com/brookewicz/ObsidianVault/blob/main/Demographics/Models.md#glmm-q2-summary)
