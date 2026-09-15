@@ -130,15 +130,14 @@ last updated: May 19, 2026
 *q1_survey_analysis*
      - finalized bleaching glmm for survey data
 
-*glmm_q1-top10sp-juvs*
-    - filtered top 9 species, included juveniles, determined best fit data distribution family
-
 *REDOglmm_q1-top10sp*
     - immune sites only - 2023 bleaching event
             - use to compare insitu dhws on bleaching proportion
     - built upon *glmm_q1-top10sp-juvs*: model structure selection and distribution family tests
 
 *old versions:*
+*glmm_q1-top10sp-juvs*
+    - filtered top 9 species, included juveniles, determined best fit data distribution family
 *modelselect_q1*
     - initial selection of model structure from deleted nb gmm_q1-top10sp. This model selection determined which factors and interactions to include in the following scripts 
 - *glmm_q1-top10sp*
