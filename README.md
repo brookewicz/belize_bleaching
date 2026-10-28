@@ -128,14 +128,16 @@ last updated: May 19, 2026
     - also compares insitu dhws (from [*InSituDHW.ipynb*](https://github.com/brookewicz/belize_bleaching/blob/main/scripts/temp/data_analysis/InSituDHW.ipynb))
     
 *q1_survey_analysis*
-     - finalized bleaching glmm for survey data
+     - glmm that tests different DHW types for 2023 event 
 
+
+
+*old versions:*
 *REDOglmm_q1-top10sp*
+    - (has since been deleted - see commit history)
     - immune sites only - 2023 bleaching event
             - use to compare insitu dhws on bleaching proportion
     - built upon *glmm_q1-top10sp-juvs*: model structure selection and distribution family tests
-
-*old versions:*
 *glmm_q1-top10sp-juvs*
     - filtered top 9 species, included juveniles, determined best fit data distribution family
 *modelselect_q1*
