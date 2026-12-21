@@ -1,0 +1,751 @@
+---
+title: An R Markdown document converted from "glmm_q5v2.ipynb"
+output: html_document
+---
+
+# Glmm Q5 - Tagged Colonies
+How do different species respond to and recover from bleaching?
+
+- tagged colony data 
+- effect of dhw on bleaching severity (and how does this differ b/w heatwaves)
+		- condition ~ dhw x specie x heatwave year + (1+ colony ID)
+			- bleaching severity: determined from bleaching/paling scores and percentages
+
+- effect of bleaching on partial mortality (and how does this differ b/w heatwaves)
+	- % live tissue ~ bleaching severity during peak x weeks since peak x specie x heatwave year (1+ colonyID)
+	- can maybe add current bleaching status too as a fixed effect (not interaction)
+
+```{r}
+library(tidyverse)
+    #incl in tidyverse installation: 
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(lubridate)
+library(repr)
+# library(broom)
+# library(ggeffects)
+library(paletteer)
+
+# library(lme4)
+# library(glmmTMB)
+# library(DHARMa)
+# library(performance)
+# library(MuMIn)
+setwd('/Users/brookesienkiewicz/Documents/belize_bleaching/')
+```
+
+```{r}
+# install.packages("sure")
+```
+
+```{r}
+# library(sure)
+```
+
+## Upload Data
+
+```{r}
+# upload colony data
+colony<-read_csv('/Users/brookesienkiewicz/Documents/sctld/SCTLD_samples/Sample_Data/CBC_ColonyData.csv', na = c("", "NA"), show_col_types = FALSE) %>%
+    dplyr::select(-OldTagNum,-Meter,-Meters_90,-Direction,-Size_Class,
+            -Date_DocumentedDisease, -Date_DocumentedMortality, -`immune_y/n`) %>%
+    dplyr::select(-matches("Notes"))
+```
+
+```{r}
+# create colony_id
+colony<-colony %>%
+    mutate(colony_id = paste0("T",TransectNum,"_",Species,'_',NewTagNum))
+
+# pivot long
+colony_long<-colony %>% pivot_longer(
+    cols = matches("\\d{6}_(Condition|Percentage)"),
+      #selects part of the column name (date and condition/%) and makes it new cols
+    names_to = c("Date", ".value"),
+    names_pattern = "(\\d{6})_(Condition|Percentage)")
+```
+
+```{r}
+# convert to month year 
+colony_long<-colony_long %>%
+    mutate(Month_year = Date) %>%
+    mutate(date = format(my(Date), "%b %Y"))
+
+colony_long<-colony_long %>%
+    separate_wider_position(cols = Date,
+    widths = c(month = 2, year = 4))
+
+# filter data
+colony_long<-colony_long %>%
+    # filter NAs
+    filter(!(is.na(Condition))) %>%
+    # filter out newly tagged colonies
+    filter(!(str_detect(Date_InitialTag, "..\\/..\\/26"))) 
+```
+
+```{r}
+samples<-read.csv('/Users/brookesienkiewicz/Documents/sctld/SCTLD_samples/Sample_Data/CBC_samples.csv') %>%
+    dplyr::select(Month_year, CollectionDate, Transect, TransectNum, Species, NewTagNum) %>%
+    mutate(fulldate = as.Date(CollectionDate, format = "%m/%d/%y")) %>%
+    # for some reason only hangman is messed up 
+    mutate(Transect = if_else(Transect == "Hangman ", "HANGMAN",Transect)) %>%
+    mutate(colony_id = paste0("T",TransectNum,"_",Species,'_',NewTagNum)) %>%
+    dplyr::select(-CollectionDate, -TransectNum, -Species, -NewTagNum) %>%
+    distinct() 
+```
+
+```{r}
+# merge 
+colony_long<-colony_long %>%
+    mutate(Month_year = as.integer(Month_year))
+
+tagged<-colony_long %>%
+    left_join(samples, by = c('colony_id','Transect','Month_year')) %>%
+    # remove not visited 
+    filter(!(str_detect(Condition, regex("not_visited", ignore_case = TRUE))))
+```
+
+```{r}
+# add in dec 2024 dates manually (not a smapling trip - got from raw datasheets or MARINEGEO uploaded survey data)
+tagged_filled <- tagged %>%
+    mutate(fulldate = case_when(
+        (date == "Dec 2024" & Transect == "BB") ~ as.Date("2024-12-10"),
+        (date == "Dec 2024" & Transect == "LAGOON") ~ as.Date("2024-12-07"),
+        (date == "Dec 2024" & Transect == "SR30N") ~ as.Date("2024-12-09"),
+        (date == "Dec 2024" & Transect == "CBC30N") ~ as.Date("2024-12-09"),
+        (date == "Dec 2024" & Transect == "CURLEW") ~ as.Date("2024-12-08"),
+        (date == "Dec 2024" & Transect == "HANGMAN") ~ as.Date("2024-12-08"),
+        TRUE ~ fulldate
+    ))
+
+# add missing fulldates by filling in from the rest of the transect 
+tagged_filled <- tagged_filled %>%
+    arrange(Transect, date, fulldate) %>%
+    group_by(Transect, date) %>%
+    # fill in missing date from previous row
+    fill(fulldate, .direction = "down") %>%
+    ungroup()
+
+# remove 2026 
+tagged_filled<-tagged_filled %>% 
+    filter(fulldate < '2026-01-01') %>%
+    # idk why this is the only column left in this format but remove
+    select(-`092026_Percent`)
+```
+
+```{r}
+# upload temp data
+    # need predicted dhw (dhw_4)
+    # and peak dhw from predicted (joined_peak_preddhw)
+```
+
+```{r}
+# upload current dhw
+preddhw <- read.csv('/Users/brookesienkiewicz/Documents/belize_bleaching/data/temp/output/insitudhw/dhw_4.csv')
+
+temp_df<-preddhw %>%
+    mutate(fulldate=as.Date(fulldate)) %>%
+    select(location_name, fulldate, CRW_DHW, dhw_4) %>%
+    rename(Transect = location_name,
+           dhw_pred = dhw_4) %>%
+    mutate(Transect = case_when(
+        Transect == 'cbc_lagoon_reef' ~ 'LAGOON',
+        Transect == 'curlew_patch_reef' ~ 'CURLEW',
+        Transect == 'cbc_30_north' ~ 'CBC30N',
+        Transect == 'south_reef_30_north' ~ 'SR30N',
+        Transect == 'bread_and_butter_patch' ~ 'BB',
+        Transect == 'hangman' ~ 'HANGMAN',
+        TRUE ~ Transect
+    )) %>%
+    filter(Transect %in% unique(tagged_filled$Transect)) %>%
+    mutate(date = format(as.Date(fulldate), "%b %Y")) %>%
+    # change 5-30-25 date to Jun
+    mutate(date = if_else(between(fulldate,as.Date("2025-05-29"), as.Date("2025-06-01")), "Jun 2025", date)) %>%
+    distinct() %>%
+    filter(!(is.na(dhw_pred)))
+```
+
+```{r}
+# add prior fulldate
+tagged_filled<-tagged_filled  %>%
+    group_by(Transect,fulldate) %>%
+    mutate(fulldate_prior = as.Date(fulldate) - lubridate::years(1))
+```
+
+```{r}
+# recalculate peaks using dhw4  (script from Q3 nbs)
+
+# start blank counter for loop
+results_list <- list()
+counter <- 1
+
+for (locat in unique(temp_df$Transect)){
+    survey_df_site<-tagged_filled %>%
+        filter(Transect == locat)
+    dhw_site<-temp_df %>%
+        filter(Transect == locat)
+        
+    # take this one survey at a time...filter each location for 1 survey (1 date)
+    for (i in as.Date(unique(survey_df_site$fulldate))){
+        i<- as.Date(i)
+        # print(i)
+        survey_df<-survey_df_site %>%
+            filter(fulldate == i)
+
+        survey_fulldate_prior <- unique(survey_df$fulldate_prior)
+        x <- unique(survey_df$date)
+
+        # filter dhw df for those dates
+        dhw_df<-dhw_site %>%
+            select(fulldate,Transect, dhw_pred, date) %>%
+            filter(between(fulldate,as.Date(survey_fulldate_prior),i))
+        
+        # only calculate peak dhw when we have 80% of the values present - help from gemini 
+        required_days <- 365 * 0.80
+        actual_days_crw <- sum(!is.na(dhw_df$dhw_pred))
+       
+        if (actual_days_crw >= required_days) {
+            max_crwdhw <- max(dhw_df$dhw_pred, na.rm = TRUE)
+            date_of_crwmax  <- dhw_df$fulldate[which.max(dhw_df$dhw_pred)]
+            weeks_since_max <- as.numeric(difftime(i, date_of_crwmax, units = "weeks"))
+        } else {
+            # Data is insufficient - assign NA to avoid misleadingly low peaks
+            max_crwdhw <- NA
+            date_of_crwmax  <- NA
+            weeks_since_max  <- NA
+            }
+        
+        # save
+        results_list[[counter]] <- data.frame(
+            Transect = locat,
+            date = x,
+            fulldate = i,
+            fulldate_prior = survey_fulldate_prior,
+            peak_dhw = max_crwdhw,
+            date_max = date_of_crwmax,
+            weeks_since_max = weeks_since_max
+        )
+        counter <- counter + 1
+    }
+}
+final_df <- bind_rows(results_list)   
+```
+
+```{r}
+# add peak and current dhw 
+tagged_filled<-tagged_filled %>% 
+    left_join(final_df, by = c("Transect","fulldate","fulldate_prior","date")) %>%
+    left_join(temp_df, by = c("Transect","fulldate","date"))
+
+tagged_filled %>%
+    filter(is.na(dhw_pred)) %>%
+    distinct(Transect, date, fulldate)
+```
+
+```{r}
+# # scale dhw
+# tagged_filled <- tagged_filled %>%
+#     mutate(crw_dhw_scaled = arm::rescale(crw_dhw)) # as in Baum 2023
+```
+
+```{r}
+colony_all <- tagged_filled %>%
+    filter(date !='Jun 2026') %>%
+    filter(!(is.na(Condition)))%>%
+    # filter(!(Transect %in% c('BB','HANGMAN'))) %>%
+    filter(!(Species %in% c("CNAT", "MMEA")))
+```
+
+```{r}
+colony_all_split <- colony_all %>% 
+  ungroup() %>%
+# keep copy of og condition and pct cols
+  mutate(condition_og = Condition,
+        pct_og = Percentage) %>%
+# separate multiple conditions 
+    separate_wider_delim(cols = Condition, delim = ",", names = c("Condition1", "Condition2"),too_few = "align_start") %>%
+    separate_wider_delim(cols = Percentage, delim = ",", names = c("Pct1", "Pct2"),too_few = "align_start") %>%
+# clean up any white spaces
+  mutate(Condition1 = str_trim(Condition1),
+        Condition2 = str_trim(Condition2)) %>%
+# convert percentages into numeric 
+  mutate(Pct1 = coalesce(as.numeric(str_remove(Pct1, "%")), 0),
+         Pct2 = coalesce(as.numeric(str_remove(Pct2, "%")), 0))
+```
+
+```{r}
+# assign bleaching scores
+  	# - 0: Healthy: no bleaching or paling present
+		# - 1: Low stress: <10% clb or <50% clp
+		# - 2: Moderate Stress: 10-50% clb or >50% clp
+		# - 3: Severe Stress: >51 % clb
+colony_all_scored<-colony_all_split %>%
+  mutate(clb_score = case_when(
+    (Condition1 == "CLB" & Pct1 > 50) | (Condition2 == "CLB" & Pct2 > 50) ~ 3, #severe bleaching/stress
+
+    # (Condition1 == "CLB" & Pct1 > 50 & Pct1 <= 80) | 
+    # (Condition2 == "CLB" & Pct2 > 50 & Pct2 <= 80) ~ 3, # severe stress
+
+    (Condition1 == "CLB" & Pct1 > 10 & Pct1 <= 50) | 
+    (Condition2 == "CLB" & Pct2 > 10 & Pct2 <= 50) |
+    (Condition1 == "CLP" & Pct1 > 50) | 
+    (Condition2 == "CLP" & Pct2 > 50) ~ 2, # moderate stress 
+
+    (Condition1 == "CLB" & Pct1 >= 10 & Pct1 <= 10) |
+    (Condition2 == "CLB" & Pct2 >= 10 & Pct2 <= 10) |
+    (Condition1 == "CLP" & Pct1 < 50) | 
+    (Condition2 == "CLP" & Pct2 < 50) ~ 1, # low stress
+    TRUE ~ 0 # no stress
+  )) %>%
+  dplyr::select(-Month_year, -TransectNum, -MaxDiameter, -Height)
+```
+
+```{r}
+# for current dhw heatwave year - group by dhw peaks (from ramp up to ramp down)
+# for peak dhw heatwave year - group by previous year peak
+
+colony_all_scored <- colony_all_scored %>%    
+    # when testing with peak dhw
+    mutate(peak_year = case_when(
+        date %in% c("Jun 2019","Oct 2019","Jan 2020") ~ "2019",
+        date == "May 2022" ~ "2021",
+        date == "Dec 2022" ~ "2022",
+        date %in% c('Sep 2023','Nov 2023',"Dec 2023","Jan 2024","Feb 2024","Apr 2024","Jun 2024","Aug 2024") ~ "2023",
+        date %in% c('Dec 2024',"May 2025","Jun 2025") ~ "2024",
+        .default = NA)) %>%
+    mutate(peak_year = factor(peak_year)) %>%
+    # when testing with current dhw 
+    mutate(heat_year = case_when(
+        date %in% c("Jun 2019","Oct 2019","Jan 2020") ~ "2019",
+        date == "May 2022" ~ "2021",
+        date == "Dec 2022" ~ "2022",
+        date %in% c('Sep 2023','Nov 2023',"Dec 2023","Jan 2024","Feb 2024","Apr 2024") ~ "2023",
+        date %in% c("Jun 2024","Aug 2024",'Dec 2024',"May 2025","Jun 2025") ~ "2024",
+        .default = NA)) %>%
+    mutate(heat_year = factor(heat_year)) %>%
+    mutate(locat = factor(if_else(
+        Transect %in% c('BB','HANGMAN'),
+        "Inshore",
+        "Offshore")
+    ))
+```
+
+```{r}
+head(colony_all_scored[1:16])
+```
+
+```{r}
+# see how many in each
+table(colony_all_scored$Species, colony_all_scored$clb_score)
+```
+
+```{r}
+# but split by year
+table(colony_all_scored$Species, colony_all_scored$clb_score, colony_all_scored$heat_year)
+```
+
+## DHW & Bleaching Severity
+- how does dhw affect bleaching responses and how does this vary across species?
+
+```{r}
+# plot dhw x bleaching severity
+head(colony_all_scored)
+```
+
+```{r}
+# only keep live colonies (dead colonies are getting grouped into 0 bleaching score )
+nrow(colony_all_scored)
+colony_filtered <- colony_all_scored %>%
+  arrange(colony_id, date) %>% 
+  group_by(colony_id) %>%
+  filter(condition_og != "Dead") %>%
+  ungroup()
+nrow(colony_filtered)
+```
+
+```{r}
+# colony_filtered$crw_year <- factor(colony_filtered$crw_year)
+unique(colony_filtered$heat_year)
+
+colony_filtered$date <- factor(colony_filtered$date, levels = c('Jun 2019','Oct 2019','May 2022','Dec 2022','Sep 2023','Nov 2023','Dec 2023','Jan 2024','Feb 2024','Apr 2024','Jun 2024','Aug 2024','Dec 2024','Jun 2025'))
+colony_filtered$Species <- factor(colony_filtered$Species)
+colony_filtered$Species <- relevel(factor(colony_filtered$Species), ref = "PSTR")
+unique(colony_filtered$Species)
+colony_filtered$colony_id <- factor(colony_filtered$colony_id)
+```
+
+```{r}
+ggplot(colony_filtered, aes(x = dhw_pred, y = clb_score))+
+    geom_jitter(height = 0.1)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+```
+
+```{r}
+options(repr.plot.height = 10, repr.plot.width = 12)
+ggplot(colony_filtered, aes(x = dhw_pred, y = clb_score))+
+    geom_jitter(height = 0.1)+
+    facet_wrap(~heat_year)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+```
+
+```{r}
+ggplot(colony_filtered, aes(x = dhw_pred, y = clb_score))+
+    geom_jitter(height = 0.1)+
+    facet_wrap(~Species)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+# can mostly just see the differences in slope with PAST
+```
+
+```{r}
+options(repr.plot.height = 13, repr.plot.width = 15)
+ggplot(colony_filtered %>%
+            filter(heat_year %in% c('2023','2024')), aes(x = dhw_pred, y = clb_score))+
+    geom_jitter(aes(color = month),height = 0.1, alpha = 0.8, size = 2)+
+    facet_grid(Species~heat_year)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+# this represents: dhw_pred * Species * heat_year
+```
+
+```{r}
+# doesnt look like theres going to be big differences but going to test anyway 
+```
+
+```{r}
+# do not have enough data points to use all data and test b/w heatwave years - going to just go with heatwave years
+```
+
+```{r}
+ggplot(colony_filtered %>%
+            filter(peak_year %in% c('2023','2024')), aes(x = peak_dhw, y = clb_score))+
+    geom_jitter(aes(color = Transect),height = 0.1, alpha = 0.8, size = 2)+
+    facet_grid(Species~peak_year)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+# this represents: peak_dhw  * Species * year
+```
+
+```{r}
+ggplot(colony_filtered %>%
+            filter(heat_year %in% c('2023','2024')), aes(x = weeks_since_max, y = clb_score))+
+    geom_jitter(aes(color = peak_dhw, shape = Transect),height = 0.1, alpha = 0.8, size = 2)+
+    facet_grid(Species~peak_year)+
+    geom_smooth(method = "glm")+
+    theme_bw()
+# this represents: peak_dhw * weeks_since_max * Species
+```
+
+```{r}
+# how could i ask about duration of bleaching?
+    # i dont think we have enough data for this 
+```
+
+### Heatwave Year
+
+```{r}
+library(ordinal)
+```
+
+```{r}
+colony_year<-colony_filtered %>%
+    filter(heat_year %in% c('2023','2024'))
+
+colony_year_off<-colony_year %>%
+    filter(locat == "Offshore")
+
+colony_year_off<-droplevels(colony_year_off)
+# convert to factor levels 
+colony_year_off$clb_score <- factor(colony_year_off$clb_score, ordered=TRUE)
+```
+
+```{r}
+ggplot(colony_year_off, aes(x = dhw_pred, y = as.numeric(clb_score)))+
+    geom_jitter(aes(color = month),height = 0.1, alpha = 0.8, size = 2)+
+    facet_grid(Species~heat_year)+
+    geom_smooth(method = "lm")+
+    theme_bw()
+```
+
+```{r}
+# ftable(colony_all_scored$Species, colony_all_scored$clb_score) # all colonies dead and alive
+ftable(colony_filtered$Species, colony_filtered$clb_score) # only live occurences 
+ftable(colony_year$Species, colony_year$clb_score) # 2023-2024 live only
+ftable(colony_year_off$Species, colony_year_off$clb_score) # 2023-2024 offshore live only
+```
+
+```{r}
+ftable(colony_year_off$Species, colony_year_off$heat_year, colony_year_off$clb_score) # 2023-2024 offshore live only
+```
+
+```{r}
+colony_year_off$Species <- relevel(factor(colony_year_off$Species), ref = "PSTR")
+unique(colony_year_off$Species)
+unique(colony_year_off$heat_year)
+unique(colony_year_off$peak_year)
+class(colony_year_off$colony_id)
+class(colony_year_off$clb_score)
+```
+
+```{r}
+moff1<-clmm(clb_score ~ (dhw_pred * Species * heat_year) + (1 | colony_id),data = colony_year_off)
+summary(moff1)
+```
+
+```{r}
+# use LRT to test significance of factors
+moff_2way <- clmm(clb_score ~ (dhw_pred + Species + heat_year)^2 + (1 | colony_id), data = colony_year_off)
+moff_1way <- clmm(clb_score ~ dhw_pred + Species + heat_year + (1 | colony_id), data = colony_year_off)
+anova(moff1, moff_2way, moff_1way)
+# 3 way interaction improves model fit 
+```
+
+```{r}
+drop1(moff1, test = "Chisq")
+# 3 way interaction is sig 
+# bleaching severity slopes vary across species and year 
+    # (the way species' bleached in response to dhw varied between years)
+drop1(moff_2way, test = "Chisq")
+```
+
+```{r}
+library(emmeans)
+```
+
+```{r}
+# bleaching slopes per species per year
+dhw_slopes <- emtrends(moff1, ~ heat_year | Species, var = "dhw_pred")
+
+dhw_slopes_df <- summary(dhw_slopes, infer = TRUE) %>% 
+  as.data.frame() %>%
+  mutate(sig = if_else(p.value<0.05, "Y","N"))  %>% 
+  arrange(desc(dhw_pred.trend))
+
+dhw_slopes_df
+```
+
+```{r}
+as.data.frame(pairs(dhw_slopes))
+```
+
+```{r}
+# obviously past is failing GREAT
+```
+
+#### Bayesian 
+
+```{r}
+# trying bayesian since I can't get any of these to converge but i dont want to throw out or simplify the bleaching scores
+```
+
+```{r}
+# xcode-select --install
+```
+
+```{r}
+# xcrun --show-sdk-path
+```
+
+```{r}
+# Sys.setenv(SDKROOT = "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk")  # use the path printed above
+# ```
+
+```{r}
+# Sys.which("arm64-apple-darwin20.0.0-clang")
+```
+
+```{r}
+library(brms)
+# system("arm64-apple-darwin20.0.0-clang --version")
+# Sys.setenv(CONDA_BUILD_SYSROOT = Sys.getenv("SDKROOT"))
+# Sys.getenv(c("CC", "CXX", "SDKROOT", "CONDA_BUILD_SYSROOT"))
+# 
+# 
+# envbin <- normalizePath(file.path(R.home(), "..", "..", "bin"))
+# Sys.setenv(PATH = paste(envbin, Sys.getenv("PATH"), sep = ":"))
+# 
+# out <- system("arm64-apple-darwin20.0.0-clang --version", intern = TRUE)
+# cat(out, sep = "\n")
+```
+
+```{r}
+myr1b <- brms::brm(clb_score ~ dhw_pred * Species * heat_year + (1 | colony_id),
+    data   = colony_year_off,
+    family = cumulative("logit"),
+    prior  = prior(normal(0, 2), class = "b"))
+
+
+# cant get this to run - package error??
+```
+
+```{r}
+summary(myr1b)
+
+pp_check(myr1b, type = "bars")
+# check that predictions match expected values
+```
+```{R}
+slopes_yr <- emtrends(myr1b, ~ heat_year | Species, var = "dhw_pred")
+slopes_yr
+
+# Within-species contrasts between years (e.g., 2023 vs 2024 slopes)
+pairs(slopes_yr)
+# HPD that dont cross 0 are "significant"
+
+```
+
+
+
+
+
+### reduced severity scores
+- rerun model with reduced severity scores and WITHOUT inshore sites
+- change to just 0 healthy, 1 paled, 2 bleached
+- still 2023 - 2025 only
+
+```{r}
+colony_year<-colony_all_scored %>%
+  mutate(clb_group = case_when(
+    Condition1 == "CLB"| Condition2 == "CLB" ~ "CLB", # bleaching
+    Condition1 == "CLP"| Condition2 == "CLP" ~ "CLP", # paling (second in order, so that anything bleached will go with worse severity score)
+    TRUE ~ "NO_CL" # no stress
+  )) %>%
+  mutate(clb_group = factor(clb_group, levels = c("NO_CL",'CLP','CLB'), ordered=TRUE)) %>%
+  filter(heat_year %in% c('2023','2024'))
+
+colony_year_off<-colony_year %>%
+    filter(locat == "Offshore")
+colony_year_off<-droplevels(colony_year_off)
+colony_year_off$colony_id <- factor(colony_year_off$colony_id)
+```
+
+```{r}
+colony_year_off$Species <- factor(colony_year_off$Species)
+colony_year_off$Species <- relevel(factor(colony_year_off$Species), ref = "PSTR")
+unique(colony_year_off$Species)
+unique(colony_year_off$heat_year)
+unique(colony_year_off$peak_year)
+class(colony_year_off$colony_id)
+class(colony_year_off$clb_group)
+unique(colony_year_off$clb_group)
+```
+
+```{r}
+ftable(colony_year_off$Species, colony_year_off$heat_year)
+ftable(colony_year_off$Species, colony_year_off$heat_year, colony_year_off$clb_score)
+ftable(colony_year_off$Species, colony_year_off$heat_year, colony_year_off$clb_group)
+```
+
+```{r}
+# relationship b/w dhw and bleaching severity - and how this differs across species and heatwave years
+myr_g1<-clmm(clb_group ~ (dhw_pred * Species * heat_year) + (1 | colony_id),
+    data = colony_year_off)
+```
+
+```{r}
+summary(myr_g1)
+```
+
+```{r}
+# bleaching slopes per species per year
+dhw_slopes <- emtrends(myr_g1, ~ heat_year | Species, var = "dhw_pred")
+
+dhw_slopes_df <- summary(dhw_slopes, infer = TRUE) %>% 
+  as.data.frame() %>%
+  mutate(sig = if_else(p.value<0.05, "Y","N"))  %>% 
+  arrange(desc(dhw_pred.trend))
+
+dhw_slopes_df
+```
+
+### Location Type
+- test overall differences in offshore and inshore colonies first 
+- still need to use 2023 - 2024 data i think. or filter to just inshore time period
+
+```{r}
+# no dlab at inshore so remove 
+colony_locat <- colony_year %>%
+    filter(Species != "DLAB") %>%
+    mutate(Species = fct_relevel(Species, "PSTR")) %>%
+    mutate(locat = fct_relevel(locat, "Inshore"))
+# colony_locat$Species<-
+```
+
+```{r}
+colony_locat$clb_score <- factor(colony_locat$clb_score, ordered=TRUE)
+colony_locat$colony_id <- factor(colony_locat$colony_id)
+unique(colony_locat$Species)
+unique(colony_locat$heat_year)
+unique(colony_locat$peak_year)
+unique(colony_locat$locat)
+class(colony_locat$colony_id)
+class(colony_locat$clb_score)
+class(colony_locat$clb_group)
+unique(colony_locat$clb_group)
+```
+
+```{r}
+# plot dhw_pred * Species * locat
+ggplot(colony_locat, aes(x = dhw_pred, y = as.numeric(clb_score)))+
+    geom_jitter(aes(color = heat_year),height = 0.1, alpha = 0.8, size = 2)+
+    facet_grid(Species~locat)+
+    geom_smooth(method = "glm")+
+    theme_bw()
+```
+
+```{r}
+ftable(colony_locat$Species, colony_locat$locat, colony_locat$clb_score)
+```
+
+```{r}
+# complete separation of ssids...
+```
+
+```{r}
+# relationship b/w dhw and bleaching severity - and how this differs across species and bw locat types
+    # all 2023 - 2025 data 
+ml1<-clmm(clb_score ~ (dhw_pred * Species * locat) + (1 | colony_id),data = colony_locat)
+```
+
+```{r}
+summary(ml1)
+```
+
+```{r}
+ml_2way<-clmm(clb_score ~ (dhw_pred + locat + Species)^2 + (1 | colony_id),data = colony_locat)
+```
+
+```{r}
+summary(ml_2way)
+```
+
+```{r}
+# try without spp????
+ml2<-clmm(clb_score ~ (dhw_pred * locat) + Species + (1 | colony_id),data = colony_locat)
+summary(ml2)
+```
+
+```{r}
+drop1(ml1, test = "Chisq")
+# 3 way interaction not sig
+drop1(ml_2way, test = "Chisq")
+# but all 2 way interactions are sig 
+```
+
+```{r}
+summary(ml2)
+```
+
+```{r}
+anova(ml1,ml2)
+```
+
+```{r}
+# difference in bleaching severities rather than slope?
+ml3<-clmm(clb_score ~ (dhw_pred * locat) + (locat * Species) + (1 | colony_id),data = colony_locat)
+summary(ml3)
+```
+
