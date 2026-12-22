@@ -541,21 +541,6 @@ as.data.frame(pairs(dhw_slopes))
 # trying bayesian since I can't get any of these to converge but i dont want to throw out or simplify the bleaching scores
 ```
 
-```{r}
-# xcode-select --install
-```
-
-```{r}
-# xcrun --show-sdk-path
-```
-
-```{r}
-# Sys.setenv(SDKROOT = "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk")  # use the path printed above
-# ```
-
-```{r}
-# Sys.which("arm64-apple-darwin20.0.0-clang")
-```
 
 ```{r}
 library(brms)
